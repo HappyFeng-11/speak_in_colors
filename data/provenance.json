@@ -1,0 +1,27 @@
+{
+  "release": "2019–2023 ACS five-year / GENZ2023 1:500,000",
+  "retrieved_local_date": "2026-11-26",
+  "processed_local_date": "2026-11-26",
+  "timezone": "America/Los_Angeles",
+  "inputs": {
+    "acsdt5y2023-b03003.dat": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b03003.dat",
+      "sha256": "8d1dc73b35b6dc5693692075a14e8b7c219534d84ce7729085ce4f62c8f17705",
+      "source_records": 543541,
+      "sf_tract_records": 244
+    },
+    "acsdt5y2023-b05002.dat": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b05002.dat",
+      "sha256": "48bbc708638cc7d83d63bd003f6c0517d75888c16a47c8248e737ce5fcb02ceb",
+      "source_records": 299147,
+      "sf_tract_records": 244
+    },
+    "cb_2023_06_tract_500k.zip": {
+      "url": "https://www2.census.gov/geo/tiger/GENZ2023/kml/cb_2023_06_tract_500k.zip",
+      "sha256": "57c8f8788796097d0c426d24a719bb0998004548dc55abc65cee30827768c183",
+      "source_records": 9109,
+      "sf_tract_records": 242
+    }
+  },
+  "output_sha256": "e06c389b326310ae3babda067cbfa243a39a9f904d158e81c988b0552d73c6b6"
+}

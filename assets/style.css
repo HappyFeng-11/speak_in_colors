@@ -1,0 +1,20 @@
+<style>
+.stApp {color:#262830}
+.stMainBlockContainer {max-width:1360px;padding-top:4.8rem;padding-bottom:4rem}
+.wordmark {font:bold 1.2rem/1.2 Arial,sans-serif;letter-spacing:-.055em;display:flex;align-items:center;gap:.65rem;border-bottom:1px solid #c9c7c0;padding:.4rem 0 1.35rem}
+.wordmark i {width:22px;height:24px;background:linear-gradient(90deg,#6864ab 0 32%, transparent 32% 37%,#528672 37% 66%,transparent 66% 71%,#d79a49 71%);transform:skewY(-16deg)}
+.eyebrow {font:600 .76rem/1.5 ui-monospace,monospace;letter-spacing:.095em;text-transform:uppercase;color:#514297}
+.hero {padding:clamp(1rem,4vw,3.7rem) 0}
+.hero h1,.mast h1 {font:500 clamp(2.8rem,5vw,5.3rem)/.99 Georgia,serif;letter-spacing:-.065em;margin:.65rem 0 1.5rem;padding:0}
+.hero h1 em {color:#514297;font-weight:normal}
+.hero p,.mast p {max-width:53ch;font-size:1.05rem;line-height:1.6;color:#535361}
+.mast {padding:2.2rem 0 .8rem}
+.mast h1 {font-size:clamp(2.6rem,4vw,4.3rem)}
+.module {border-top:3px solid var(--accent);padding:1.1rem 0 0}
+.module h3 {font:500 1.85rem/1.2 Georgia,serif;letter-spacing:-.04em;margin:0;padding:0}
+.module p {font-size:.96rem;color:#525463;margin:.6rem 0}
+.atlas {background:#25263e;color:#f8f7ff;padding:1rem 1.2rem;border-radius:3px}
+.atlas img {width:100%;display:block;max-height:340px}
+.atlas header,.atlas footer {font: .76rem/1.5 ui-monospace,monospace;letter-spacing:.035em;display:flex;justify-content:space-between;gap:1rem}
+.atlas footer {border-top:1px solid #62647e;padding-top:.6rem}
+</style>

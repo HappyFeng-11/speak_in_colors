@@ -1,0 +1,28 @@
+name: Research platform QA
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+            constraints.txt
+      - run: python -m pip install -c constraints.txt -r requirements-dev.txt
+      - run: python -m pip check
+      - run: ruff check .
+      - run: python -m pytest -q
+      - name: Boot Streamlit and verify local health
+        run: |
+          python -m streamlit run app.py --server.headless true > runner-streamlit.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" || true' EXIT
+          curl --fail --silent --retry 12 --retry-all-errors --retry-delay 1 http://127.0.0.1:8501/_stcore/health | grep -qx ok
