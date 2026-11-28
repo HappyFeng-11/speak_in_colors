@@ -7,11 +7,7 @@ st.html('<header class="editor-spread about-spread"><div><small>An Open Geospati
         '<figure>' + city_image(city) + '<figcaption>Golden Gate Bridge · '
         f'<a href="{city.photo.rights_page}">{city.photo.credit}</a> · {city.photo.license}'
         '</figcaption></figure></header>')
-st.html('''<section class="about-sections"><article><h2>Our story</h2>
-<p>A UC Berkeley CYPLAN 101 group project began with a familiar task: find data for a map.
-Comparing sources meant cleaning files, tracing dates and matching boundaries.
-Speak In Colors grew out of that work.</p></article>
-<article><h2>Our mission</h2><p>Speak In Colors, a public-interest organization founded by Lanjun Feng, develops this initiative to make urban geospatial data easier to find, inspect and reuse.
+st.html('''<section class="about-sections"><article><h2>Our mission</h2><p>Speak In Colors, a public-interest organization founded by Lanjun Feng, develops this initiative to make urban geospatial data easier to find, inspect and reuse.
 Each map leads back to its definitions, sources and limitations.</p></article>
 <article><h2>Our research focus</h2><p>Explore racial and ethnic diversity, urban environments
 and public resources in San Francisco, with attention to communities of color and the full population
