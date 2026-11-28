@@ -1,6 +1,8 @@
 # Speak In Colors 1.0.0
 
-An Open Geospatial Research Initiative by Speak In Colors. Founded and led by Lanjun Feng, project lead and developer. Prepared for the first public release. Publication date and hosted URL will be recorded after anonymous verification.
+An Open Geospatial Research Initiative by Speak In Colors. Founded and led by Lanjun Feng, project lead and developer.
+
+[Open the live atlas](https://speakincolors.streamlit.app/). Version 1.0.0 was released on November 27, 2026 (Los Angeles time). Public website access was verified on November 28, 2026.
 
 Explore population, urban environments and resource distributions within San Francisco County through three linked atlases. The public edition includes ACS observations with source definitions, three historical five-year releases, native Census boundaries, tree and park data, facilities, public transport stop records and workplace jobs. Five research packages retain the periods and geographic units of their members. Open Data provides reproducible extracts and provenance. Research compares population-weighted and equal-tract summaries.
 

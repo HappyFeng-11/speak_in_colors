@@ -3,6 +3,8 @@ message: "Cite the version of the software used and cite each source dataset sep
 title: Speak In Colors
 type: software
 version: "1.0.0"
+date-released: "2026-11-27"
+url: https://speakincolors.streamlit.app/
 authors:
   - given-names: Lanjun
     family-names: Feng

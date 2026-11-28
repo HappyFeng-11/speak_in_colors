@@ -2,6 +2,8 @@
 
 **Mapping Diversity. Revealing Disparities.**
 
+[Open the live atlas](https://speakincolors.streamlit.app/) · [v1.0.0 release](https://github.com/HappyFeng-11/speak_in_colors/releases/tag/v1.0.0) · November 27, 2026 (Los Angeles)
+
 **An Open Geospatial Research Initiative by Speak In Colors.**
 
 Speak In Colors is an open geospatial research project by Speak In Colors, a public-interest organization founded and led by Lanjun Feng. The organization uses open data, geographic research and public education to make urban geography accessible. Lanjun Feng is the founder, project lead and developer, and an undergraduate student in geography at the University of California, Berkeley. [Organization Website](https://speakincolors.wordpress.com/)
@@ -12,7 +14,6 @@ The initiative explores racial and ethnic diversity, urban environments, public 
 
 Choose San Francisco in Explore, then enter People, Environment or Opportunity. Try CT 101.02 or GEOID `06075010102`. Select an indicator and compare the map, profile and distribution. Research illustrates the difference between population weighting and equal weighting of tracts. Open Data provides CSV, GeoJSON, metadata, passports and five research packages. Keep GEOIDs as text when importing data.
 
-**Live website:** public deployment and anonymous verification are pending.
 
 ## Scientific data and methods
 
