@@ -1,3 +1,11 @@
+# Speak In Colors 1.1.0
+
+Released November 28, 2026 (Los Angeles). [Open the website](https://speakincolors.streamlit.app/).
+
+Copy an Atlas link to restore its indicator, tract, observation period and boundary in a new session. Open the indicator definition, dataset passport and scoped CSV directly from the map. Unavailable release identifiers produce a notice.
+
+[Two Ways to Measure a City](https://speakincolors.streamlit.app/research) includes the exact ACS inputs, inclusion flags, formulas and independent reproduction script. Differences use unrounded shares. No datasets or research cities were added. The data release identifier remains 1.0.0. Software is licensed AGPL-3.0-only; third-party terms remain separate.
+
 # Speak In Colors 1.0.0
 
 An Open Geospatial Research Initiative by Speak In Colors. Founded and led by Lanjun Feng, project lead and developer.

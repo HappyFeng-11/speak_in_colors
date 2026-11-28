@@ -14,3 +14,5 @@
 Lanjun Feng founded Speak In Colors and leads this initiative as its developer. The attribution and affiliation in CITATION.cff were supplied by Lanjun Feng. Codex updated the release text and ran automated verification.
 
 2026-11-28 · Codex implemented local V1.1 map-state restoration, linked definitions and indicator downloads, and the weighting demonstration using the existing public data snapshot. The owner specified the scope and release boundary. Software tests, browser observations and independent arithmetic are documented in V1.1_ACCEPTANCE_REPORT.md. Human scientific review remains pending.
+
+2026-11-28 · Codex reviewed the candidate and prepared release metadata and verification. Lanjun Feng authorized publication. Software verification is distinct from human scientific review.

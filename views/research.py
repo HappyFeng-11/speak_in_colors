@@ -43,6 +43,7 @@ st.caption(f"ACS 2019–2023 five-year estimates · {result['valid_tracts']} pop
            f"{result['excluded_tracts']} excluded for missing counts or zero population. "
            "These descriptive estimates carry sampling uncertainty.")
 st.metric("Resident-weighted minus tract-weighted", f"{result['difference_pp']:+.2f} pp")
+st.caption("The percentage-point difference uses the unrounded shares. Each displayed number is rounded separately.")
 st.caption(f"{result['source_tracts']} source tracts · {result['mapped_tracts']} mapped · "
            f"{result['unmatched']} without polygons · {result['zero_denominators']} zero denominators · "
            f"{result['missing']} missing observations. Geometry is checked separately from statistical eligibility.")

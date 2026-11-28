@@ -8,9 +8,9 @@ Explore population, urban environments and resource distributions within San Fra
 
 CalEnviroScreen files remain available from California OEHHA. Public project downloads exclude their tract values. ACS uncertainty, open-ended estimates, overlapping windows and geographic differences limit comparisons. Berkeley and Oakland are planned. AGPL-3.0-only applies to project code; consult THIRD_PARTY.md for other material. Owner scientific review remains separate from software testing.
 
-## 1.1.0 release candidate — local review, November 28, 2026
+## 1.1.0 public release, November 28, 2026
 
 - Added shareable, registry-validated Atlas links, explicit boundary and release checks, clipboard fallback and focused Open Data links.
 - Added scoped CSV extracts, linked definitions and source metadata. Preserved the approved public data snapshot.
 - Added Two Ways to Measure a City with exact tract inputs, eligibility, source notes and a standalone reproduction script.
-- Candidate and browser evidence are documented in docs/V1.1_ACCEPTANCE_REPORT.md. Public release date is pending.
+- Candidate and browser evidence are documented in docs/V1.1_ACCEPTANCE_REPORT.md. The public data snapshot remains at 1.0.0.

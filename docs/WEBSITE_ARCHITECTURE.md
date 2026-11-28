@@ -13,3 +13,5 @@ Final RC: Research draws a shared-axis chart from the existing compare_share_met
 ## V1.1 research flows
 
 A changed Atlas URL initializes registered widgets, which then synchronize the URL as the visitor works. src/indicator_access.py resolves scoped layer IDs and prepares extracts. src/indicator_ui.py presents the same definitions and downloads in Atlas and Open Data. Geographic compatibility is checked before restoring selection. src/research_case.py pivots the historical release into the case input table; the chart and downloadable case both use that table.
+
+2026-11-28 · Production follows main on Community Cloud. To roll back this release, restore the tracked tree from the preceding production revision 63d9d54 in a new forward commit, push after verifying the tree, and recheck anonymous access. Preserve both release tags.

@@ -28,6 +28,6 @@ st.html("""<footer class="sic-footer editorial-footer"><div class="footer-head">
 <nav aria-label="Footer"><a href="./explore" target="_self">Explore</a>
 <a href="./research" target="_self">Research</a><a href="./open_data" target="_self">Open Data</a>
 <a href="./about" target="_self">About</a></nav></div>
-<div class="footer-meta"><span><a href="./about#project-status" target="_self">Website V1.0.0</a> · Founded and led by Lanjun Feng · <a href="https://github.com/HappyFeng-11/speak_in_colors/tree/v1.0.0">Source Code · AGPL-3.0</a></span>
+<div class="footer-meta"><span><a href="./about#project-status" target="_self">Website V1.1.0</a> · Founded and led by Lanjun Feng · <a href="https://github.com/HappyFeng-11/speak_in_colors/tree/v1.1.0">Source Code · AGPL-3.0</a></span>
 <span>U.S. Census Bureau · DataSF · California OEHHA ·
 <a href="./open_data#source-catalog" target="_self">Data sources and credits</a></span></div></footer>""")
