@@ -1,0 +1,14 @@
+{
+  "name": "cb_2020_06_tract_500k.zip",
+  "sha256": "e4875393e89927041523b59cc5cea4bf9c37fa7ea5a59162bf0f1c60bf8b32eb",
+  "url": "https://www2.census.gov/geo/tiger/GENZ2020/kml/cb_2020_06_tract_500k.zip",
+  "provider": "U.S. Census Bureau",
+  "license": "Public domain",
+  "crs": "OGC:CRS84",
+  "vintage": 2020,
+  "mapped_tracts": 242,
+  "retrieval_date": "2026-11-27",
+  "output_sha256": {
+    "sf_tracts_2020.geojson": "91ea073fea7b194f902886ead5e5d28904a371d0a379b6aba4836a420e0e13c6"
+  }
+}

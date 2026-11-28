@@ -1,0 +1,20 @@
+{
+  "provider": "U.S. Census Bureau LEHD",
+  "period": "2023",
+  "license": "U.S. government public domain",
+  "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ca/wac/ca_wac_S000_JT00_2023.csv.gz",
+  "source_sha256": "f062c82b1dd7b4d4441078c9e8d779c258a6eb71cc0312a10e3bb523c17951b6",
+  "raw_rows": 262357,
+  "matched_blocks": 5009,
+  "source": "https://lehd.ces.census.gov/data/",
+  "geography": "2020 census block aggregated to tract",
+  "unit": "jobs",
+  "field": "C000, JT00, S000",
+  "total_jobs": 747999,
+  "method": "Filter workplace block prefix 06075 and sum by first eleven digits.",
+  "limitations": "Disclosure-protected job estimates. People may hold multiple jobs. Missing tract records remain unavailable.",
+  "retrieval_date": "2026-11-27",
+  "output_sha256": {
+    "sf_workplaces.csv": "cfcdde6107b0c0a53fc4627d096b55e6d476db88b80179d22e05b9026c8fe711"
+  }
+}

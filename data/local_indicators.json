@@ -1,0 +1,183 @@
+{
+  "retrieval_date": "2026-11-27",
+  "retrieval_timezone": "America/Los_Angeles",
+  "coverage": "San Francisco County",
+  "boundary_sha256": "e06c389b326310ae3babda067cbfa243a39a9f904d158e81c988b0552d73c6b6",
+  "datasets": {
+    "sf_pollution.csv": {
+      "provider": "California OEHHA",
+      "theme": "Environment",
+      "version": "5.0 July 2026",
+      "source": "https://oehha.ca.gov/calenviroscreen/maps-data",
+      "license": "Public use unrestricted per data.ca.gov rights statement; named license unspecified.",
+      "url": "https://publish.data.ca.gov/dataset/72b28c84-ceac-4886-9f71-d422470d2223/resource/c4e277e0-cf23-4a8f-b07e-c8544c5d3d2b/download/calenviroscreen50_070126.csv",
+      "sha256": "3abb90971997cc151afe8c0ba46a01f544d1f8aaf4bc8b5d1f72c6d46007a296",
+      "source_rows": 9106,
+      "dictionary_url": "https://publish.data.ca.gov/dataset/72b28c84-ceac-4886-9f71-d422470d2223/resource/31ddb21a-44bb-4cb0-81d8-6e2f80ee359d/download/final-calenviroscreen-5.0-data-dictionary.pdf",
+      "dictionary_sha256": "1c730d0a9a7e727185039d2850d466ebc76ebcbc0b986e0d5494ca0388fe7eab",
+      "geography": "2020 decennial census tracts",
+      "crs": "Nonspatial",
+      "matched_tracts": 241,
+      "atlas_tracts_without_record": [
+        "06075980401"
+      ],
+      "method": "Filter by county and verify GEOID overlap. Retain source statewide percentiles.",
+      "limitations": "The GEOID match checks identifier coverage, without establishing geometric equivalence.",
+      "indicators": {
+        "ozoneP": {
+          "label": "Ozone",
+          "period": "2022–2024",
+          "unit": "California statewide percentile",
+          "moe": null,
+          "denominator": null,
+          "status": "VERIFIED",
+          "missing": 0
+        },
+        "pmP": {
+          "label": "PM2.5 excluding detected wildfire smoke days",
+          "period": "2022–2024",
+          "unit": "California statewide percentile",
+          "moe": null,
+          "denominator": null,
+          "status": "VERIFIED",
+          "missing": 0
+        },
+        "dieselP": {
+          "label": "Diesel particulate matter emissions",
+          "period": "2021",
+          "unit": "California statewide percentile",
+          "moe": null,
+          "denominator": null,
+          "status": "VERIFIED",
+          "missing": 0
+        },
+        "trafficP": {
+          "label": "Traffic impacts",
+          "period": "2023",
+          "unit": "California statewide percentile",
+          "moe": null,
+          "denominator": null,
+          "status": "VERIFIED",
+          "missing": 0
+        }
+      }
+    },
+    "sf_trees_by_tract.csv": {
+      "provider": "San Francisco Public Works",
+      "theme": "Environment",
+      "dataset": "San Francisco Street Tree Inventory",
+      "source": "https://data.sf.gov/d/tkzw-k3nq",
+      "url": "https://data.sf.gov/api/views/tkzw-k3nq/rows.csv?accessType=DOWNLOAD",
+      "metadata_url": "https://data.sf.gov/api/views/tkzw-k3nq.json",
+      "metadata_sha256": "b8701bf60e073e6953252a8e3270e3bc949887e475e119ce453cfb83f57d60b8",
+      "license": {
+        "name": "Open Data Commons Public Domain Dedication and License",
+        "termsLink": "http://opendatacommons.org/licenses/pddl/1.0/"
+      },
+      "sha256": "b808b93ceaca073abb2e397bbaa88f452eadf912fb1912d7a0f26e566c0bf121",
+      "source_rows": 144655,
+      "source_metadata_updated_epoch_utc": 1795714719,
+      "source_observation_dates": {
+        "2026-09-30": 141759,
+        "2026-10-02": 21,
+        "2026-10-03": 3,
+        "2026-10-06": 5,
+        "2026-10-09": 11,
+        "2026-10-10": 15,
+        "2026-10-12": 1,
+        "2026-10-14": 6,
+        "2026-10-15": 7,
+        "2026-10-16": 9,
+        "2026-10-17": 4,
+        "2026-10-19": 2,
+        "2026-10-20": 418,
+        "2026-10-21": 1,
+        "2026-10-24": 9,
+        "2026-10-27": 31,
+        "2026-10-28": 15,
+        "2026-10-29": 2,
+        "2026-10-30": 3,
+        "2026-10-31": 1,
+        "2026-11-03": 1,
+        "2026-11-04": 27,
+        "2026-11-05": 17,
+        "2026-11-17": 373,
+        "2026-11-18": 14,
+        "2026-11-19": 743,
+        "2026-11-20": 15,
+        "2026-11-21": 794,
+        "2026-11-24": 52,
+        "2026-11-25": 21,
+        "2026-11-26": 275
+      },
+      "geography": "GENZ2023 atlas tracts",
+      "crs": "Point longitude/latitude CRS84; output nonspatial",
+      "matched_points": 138896,
+      "output_rows": 242,
+      "excluded": {
+        "missing_coordinates": 5754,
+        "outside_atlas_geometry": 2,
+        "ambiguous_boundary": 3
+      },
+      "method": "Unique asset IDs with one point intersection against atlas polygons. Count by GEOID.",
+      "limitations": "Inventory completeness and point precision vary. Unmatched includes shoreline and out-of-county points.",
+      "indicators": {
+        "count": {
+          "label": "Street tree inventory records",
+          "unit": "records",
+          "missing": 0,
+          "status": "VERIFIED",
+          "denominator": null,
+          "moe": null
+        }
+      }
+    },
+    "sf_facilities_by_tract.csv": {
+      "provider": "City and County of San Francisco",
+      "theme": "Opportunity",
+      "dataset": "City Facilities",
+      "source": "https://data.sf.gov/d/nc68-ngbr",
+      "url": "https://data.sf.gov/api/views/nc68-ngbr/rows.csv?accessType=DOWNLOAD",
+      "metadata_url": "https://data.sf.gov/api/views/nc68-ngbr.json",
+      "metadata_sha256": "4250e4975bd1e948830f0691c97de32b5225d8e787a4a4ecbb8b6c62f20bc663",
+      "license": {
+        "name": "Open Data Commons Public Domain Dedication and License",
+        "termsLink": "http://opendatacommons.org/licenses/pddl/1.0/"
+      },
+      "sha256": "7a08d0f351ffe1578f4327de507e663c8bb0215cb95442b489badca4789291b1",
+      "source_rows": 1734,
+      "source_metadata_updated_epoch_utc": 1795717030,
+      "source_observation_dates": {
+        "2026/10/26 05:36:00 PM": 1,
+        "2026/10/26 05:37:00 PM": 1733
+      },
+      "geography": "GENZ2023 atlas tracts",
+      "crs": "Point longitude/latitude CRS84; output nonspatial",
+      "matched_points": 1350,
+      "output_rows": 242,
+      "excluded": {
+        "outside_atlas_geometry": 384
+      },
+      "method": "Unique asset IDs with one point intersection against atlas polygons. Count by GEOID.",
+      "limitations": "Inventory completeness and point precision vary. Unmatched includes shoreline and out-of-county points.",
+      "indicators": {
+        "count": {
+          "label": "City facility inventory records",
+          "unit": "records",
+          "missing": 0,
+          "status": "VERIFIED",
+          "denominator": null,
+          "moe": null
+        }
+      },
+      "point_output": "sf_facilities.csv",
+      "public_library_jurisdiction": 29
+    }
+  },
+  "output_sha256": {
+    "sf_pollution.csv": "82264249d215319d9f412505e69c36f78ca9d63b83606aef84a30343317cb558",
+    "sf_trees_by_tract.csv": "0c00027b036782adcfb74933354703dc747f478dc97bc38da7bd3332adc020f5",
+    "sf_facilities_by_tract.csv": "c24183c78c7df6d00baac850d0975c47272215b2ad64af836915f2410b8cd729",
+    "sf_facilities.csv": "74b344a27012edfd15954ce1ad8213ce4e367b52b2f44d0002f5ce75bc4ac91b"
+  }
+}

@@ -1,4 +1,6 @@
 import unittest
+
+import pytest
 from shapely.geometry import shape
 
 from src.analysis import load_data
@@ -21,3 +23,29 @@ class SnapshotTests(unittest.TestCase):
             share = frame[group + "_pct"]
             self.assertTrue(share.dropna().between(0, 100).all())
             self.assertTrue(share[frame.population == 0].isna().all())
+
+
+@pytest.mark.parametrize("theme,fill,outline", [
+    ("People", "#F2B84B", "#85500C"),
+    ("Environment", "#EF8D99", "#9A3650"),
+    ("Opportunity", "#639DE5", "#28568D"),
+])
+def test_selected_polygon_color_and_clear(theme, fill, outline):
+    from src.atlas_theme import SELECTION
+    from folium import GeoJson
+    from src.visualization import demographic_map, tract_name
+
+    collection, frame = load_data()
+    geoid = "06075010102"
+    assert tract_name(geoid) == "Census Tract 101.02"
+    for selected in (geoid, None):
+        for opacity in (.1, 1):
+            atlas, _, _ = demographic_map(collection, frame, "population", selected, opacity, selection=SELECTION[theme])
+            layer = next(item for item in atlas._children.values() if isinstance(item, GeoJson))
+            for feature in layer.data["features"]:
+                style = layer.style_function(feature)
+                if feature["id"] == selected:
+                    assert (style["fillColor"], style["color"], style["fillOpacity"]) == (fill, outline, 1)
+                else:
+                    assert style["fillColor"] == feature["properties"]["color"]
+                    assert style["fillOpacity"] == opacity

@@ -1,0 +1,60 @@
+{
+  "source": "https://data.sf.gov/d/ni2e-vpbg",
+  "license": {
+    "name": "Open Data Commons Public Domain Dedication and License",
+    "termsLink": "http://opendatacommons.org/licenses/pddl/1.0/"
+  },
+  "metadata_endpoint": "https://data.sf.gov/api/views/ni2e-vpbg.json",
+  "metadata_sha256": "721812c2807d8c59a1c669d62abadd8ac4bb44286170f6d6af96b08ea15effb5",
+  "rows_updated_epoch": 1468346197,
+  "provider": "San Francisco Planning",
+  "type": "Historical mapped tree canopy",
+  "period": "June 2010 aerial imagery; historical study for the 2013 Urban Forest Plan",
+  "urls": [
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=0&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=20000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=40000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=60000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=80000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=100000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=120000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=140000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=160000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=180000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=200000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=220000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=240000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=260000&%24order=%3Aid",
+    "https://data.sf.gov/resource/ni2e-vpbg.geojson?%24limit=20000&%24offset=280000&%24order=%3Aid"
+  ],
+  "input_sha256": {
+    "canopy-page-0.geojson": "7074ff111cba54ef5e160e31d2a410cb2cad8b266ed6f2f25dd39d95945bb021",
+    "canopy-page-20000.geojson": "6c9bfb4f5779aa3d05cd0b748429988906112d7ec3ad586def3dda3565b78c87",
+    "canopy-page-40000.geojson": "ef0f1b6158b647f13f2bd3aeeb6c946d5f1aa63a7a300f387c9f9cef4f93497f",
+    "canopy-page-60000.geojson": "5ecec4580849e7888a48b1a6c5378a58eb5b578248309bce542d8d9880a06d43",
+    "canopy-page-80000.geojson": "32a1413a0ba8644ef06df4f82e5e30c9745d9843d6b6bd3dccbc39327e49eb1d",
+    "canopy-page-100000.geojson": "1b162b0e6e8a282812448cee696cca098e8ce1477594fbc94f1de7c179bccf61",
+    "canopy-page-120000.geojson": "1a4af0c018c05b46b6d562bc00586dff37ab8c8bf1b9423af495cde16b78b88e",
+    "canopy-page-140000.geojson": "d4993c1beae5340124cd837568187109eaf68b111eef5590e15facd5f0cece71",
+    "canopy-page-160000.geojson": "ab0fd744369039c61b2330a5abb69bb221a174e1fe7cdb696b60d3b28b074528",
+    "canopy-page-180000.geojson": "148c8132d7866d5b3e6b0ac2a209e3c6f985c839fc2086220f3045a9bf6141e2",
+    "canopy-page-200000.geojson": "4df97007f5e3e29b0254410563a78567f3bec3a754bf9e4aa1e80b39ac8ad9bf",
+    "canopy-page-220000.geojson": "c6457b03187521b13f11cb767ac55d9854b5ef2aeaf170bf644db8bbb7ba39e0",
+    "canopy-page-240000.geojson": "ad422fba6ace507643cbb090ace94760247d7970e4e3ef6299ba28d101ed397d",
+    "canopy-page-260000.geojson": "07096010a43d1fcc37234882c74e9bc23160489ae03c91ddf99422221e1157ec",
+    "canopy-page-280000.geojson": "5ca895b5dfbf5d47394b897acca47fd3685c73013c6efe66618ba6bc8d764c1c"
+  },
+  "source_rows": 289219,
+  "missing_geometry": 0,
+  "repaired_geometry": 5237,
+  "output_rows": 242,
+  "boundary_sha256": "e06c389b326310ae3babda067cbfa243a39a9f904d158e81c988b0552d73c6b6",
+  "crs": "EPSG:3310 California Albers equal-area",
+  "method": "Project, clip per tract, and union overlaps before summing square meters.",
+  "limitations": "Area share uses the generalized cartographic tract polygon including any enclosed water. Park properties include mixed land uses. Historical canopy is a mapped study snapshot.",
+  "methodology_url": "https://data.sf.gov/api/views/ni2e-vpbg/files/d936e6a5-e9f9-4bde-882e-cebf9470d784?download=true&filename=UTC_Methodology.docx",
+  "retrieval_date": "2026-11-27",
+  "output_sha256": {
+    "sf_canopy.csv": "df85f59a32ddcefbae9acc1a97c8654f05566f0fc6b280693ee0f5cf50fd80aa"
+  }
+}

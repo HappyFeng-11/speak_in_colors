@@ -1,0 +1,384 @@
+{
+  "provider": "U.S. Census Bureau",
+  "license": "U.S. government public domain",
+  "crs": "CSV nonspatial; native GeoJSON in CRS84",
+  "releases": {
+    "2022": {
+      "period": "2018–2022",
+      "geography": "GENZ2022",
+      "boundary": {
+        "name": "cb_2022_06_tract_500k.zip",
+        "sha256": "e716d8abb949813d67a0b6b69f8e9e9c2c81a3bed4af29b711f7f1cc80152d66",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2022/kml/cb_2022_06_tract_500k.zip"
+      },
+      "comparison_with_2023": {
+        "shared_ids": 242,
+        "exact_equal_geometry": 214,
+        "changed_geometry_ids": [
+          "06075010202",
+          "06075010300",
+          "06075010500",
+          "06075012602",
+          "06075016802",
+          "06075017700",
+          "06075017903",
+          "06075018000",
+          "06075020101",
+          "06075022600",
+          "06075023300",
+          "06075025100",
+          "06075025200",
+          "06075025800",
+          "06075026402",
+          "06075026403",
+          "06075030600",
+          "06075030700",
+          "06075031301",
+          "06075031302",
+          "06075033203",
+          "06075060400",
+          "06075060701",
+          "06075061401",
+          "06075061402",
+          "06075061506",
+          "06075061507",
+          "06075980501"
+        ],
+        "reference_only": [],
+        "other_only": []
+      },
+      "tables": {
+        "B03003": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/5YRData/acsdt5y2022-b03003.dat",
+          "sha256": "c7e80eb39b6cf419a7fa05d8ff86dd4d5d73d26bae5e2875cac368ba9af950de",
+          "source_rows": 546335,
+          "county_tract_rows": 244,
+          "outside_native_boundary": [
+            "06075990100",
+            "06075990200"
+          ]
+        },
+        "B05002": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/5YRData/acsdt5y2022-b05002.dat",
+          "sha256": "493f617cd64b416868d55ceca324f2e23d549a5ef046194b1501f9de3ef0ced9",
+          "source_rows": 301904,
+          "county_tract_rows": 244,
+          "outside_native_boundary": [
+            "06075990100",
+            "06075990200"
+          ]
+        },
+        "B19013": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/5YRData/acsdt5y2022-b19013.dat",
+          "sha256": "54dc9c5f15146d861080919372c1dde3f8b51c7bc3f8c175d97b60f2d1c6b85b",
+          "source_rows": 546335,
+          "county_tract_rows": 244,
+          "outside_native_boundary": [
+            "06075990100",
+            "06075990200"
+          ]
+        }
+      }
+    },
+    "2023": {
+      "period": "2019–2023",
+      "geography": "GENZ2023",
+      "boundary": {
+        "name": "cb_2023_06_tract_500k.zip",
+        "sha256": "57c8f8788796097d0c426d24a719bb0998004548dc55abc65cee30827768c183",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2023/kml/cb_2023_06_tract_500k.zip"
+      },
+      "comparison_with_2023": {
+        "shared_ids": 242,
+        "exact_equal_geometry": 242,
+        "changed_geometry_ids": [],
+        "reference_only": [],
+        "other_only": []
+      },
+      "tables": {
+        "B03003": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b03003.dat",
+          "sha256": "8d1dc73b35b6dc5693692075a14e8b7c219534d84ce7729085ce4f62c8f17705",
+          "source_rows": 543541,
+          "county_tract_rows": 244,
+          "outside_native_boundary": [
+            "06075990100",
+            "06075990200"
+          ]
+        },
+        "B05002": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b05002.dat",
+          "sha256": "48bbc708638cc7d83d63bd003f6c0517d75888c16a47c8248e737ce5fcb02ceb",
+          "source_rows": 299147,
+          "county_tract_rows": 244,
+          "outside_native_boundary": [
+            "06075990100",
+            "06075990200"
+          ]
+        },
+        "B19013": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b19013.dat",
+          "sha256": "c9007017b7bb29ba758c77612ec9a4a0b897a4ed931d527754629866f580a110",
+          "source_rows": 543541,
+          "county_tract_rows": 244,
+          "outside_native_boundary": [
+            "06075990100",
+            "06075990200"
+          ]
+        }
+      }
+    },
+    "2024": {
+      "period": "2020–2024",
+      "geography": "GENZ2024",
+      "boundary": {
+        "name": "cb_2024_06_tract_500k.zip",
+        "sha256": "4a11daa4fb81eeabdb386be0809d7dae8b1d0972bcc41ef713341e2968d4b134",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2024/kml/cb_2024_06_tract_500k.zip"
+      },
+      "comparison_with_2023": {
+        "shared_ids": 242,
+        "exact_equal_geometry": 206,
+        "changed_geometry_ids": [
+          "06075010500",
+          "06075017700",
+          "06075018000",
+          "06075020401",
+          "06075020402",
+          "06075021300",
+          "06075021600",
+          "06075022600",
+          "06075023001",
+          "06075023103",
+          "06075023200",
+          "06075025100",
+          "06075025200",
+          "06075026201",
+          "06075026302",
+          "06075026303",
+          "06075026402",
+          "06075026403",
+          "06075026404",
+          "06075031301",
+          "06075031302",
+          "06075033001",
+          "06075033002",
+          "06075033203",
+          "06075047904",
+          "06075060400",
+          "06075060502",
+          "06075060701",
+          "06075061000",
+          "06075061401",
+          "06075061402",
+          "06075061507",
+          "06075980300",
+          "06075980501",
+          "06075980600",
+          "06075980900"
+        ],
+        "reference_only": [],
+        "other_only": []
+      },
+      "tables": {
+        "B03003": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b03003.dat",
+          "sha256": "d1028ce03da02a6e625cd25443e1445ed0116b666d56dcdfe2def026ac68a327",
+          "source_rows": 543579,
+          "county_tract_rows": 244,
+          "outside_native_boundary": [
+            "06075990100",
+            "06075990200"
+          ]
+        },
+        "B05002": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b05002.dat",
+          "sha256": "7c97161f6a299ba213b54acad4fc869bd993f438ca70287a61d5b857d98ba295",
+          "source_rows": 299181,
+          "county_tract_rows": 244,
+          "outside_native_boundary": [
+            "06075990100",
+            "06075990200"
+          ]
+        },
+        "B19013": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b19013.dat",
+          "sha256": "b25a176b0e6c339b6f3a2a0d3d8446bf06f5f080b4395993ec9a8313efb1c229",
+          "source_rows": 543579,
+          "county_tract_rows": 244,
+          "outside_native_boundary": [
+            "06075990100",
+            "06075990200"
+          ]
+        }
+      }
+    }
+  },
+  "ces_2020_boundary": {
+    "name": "cb_2020_06_tract_500k.zip",
+    "sha256": "e4875393e89927041523b59cc5cea4bf9c37fa7ea5a59162bf0f1c60bf8b32eb",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2020/kml/cb_2020_06_tract_500k.zip",
+    "comparison": {
+      "shared_ids": 242,
+      "exact_equal_geometry": 97,
+      "changed_geometry_ids": [
+        "06075010101",
+        "06075010102",
+        "06075010201",
+        "06075010202",
+        "06075010300",
+        "06075010402",
+        "06075010500",
+        "06075010800",
+        "06075011200",
+        "06075011300",
+        "06075011700",
+        "06075012202",
+        "06075012204",
+        "06075012301",
+        "06075012302",
+        "06075012403",
+        "06075012406",
+        "06075012602",
+        "06075012700",
+        "06075012801",
+        "06075012901",
+        "06075012902",
+        "06075013001",
+        "06075013002",
+        "06075013101",
+        "06075013102",
+        "06075013200",
+        "06075013300",
+        "06075013500",
+        "06075015100",
+        "06075015201",
+        "06075015202",
+        "06075015401",
+        "06075015402",
+        "06075015701",
+        "06075015702",
+        "06075015802",
+        "06075016000",
+        "06075016101",
+        "06075016102",
+        "06075016400",
+        "06075016500",
+        "06075016602",
+        "06075016700",
+        "06075016801",
+        "06075016900",
+        "06075017000",
+        "06075017700",
+        "06075017801",
+        "06075017804",
+        "06075017903",
+        "06075018000",
+        "06075020102",
+        "06075020201",
+        "06075020300",
+        "06075020401",
+        "06075020402",
+        "06075020601",
+        "06075020602",
+        "06075021100",
+        "06075021200",
+        "06075021300",
+        "06075021400",
+        "06075021500",
+        "06075021600",
+        "06075021700",
+        "06075021800",
+        "06075022600",
+        "06075022702",
+        "06075022704",
+        "06075022801",
+        "06075022802",
+        "06075023001",
+        "06075023102",
+        "06075023103",
+        "06075023200",
+        "06075023300",
+        "06075023400",
+        "06075025100",
+        "06075025200",
+        "06075025401",
+        "06075025403",
+        "06075025600",
+        "06075025701",
+        "06075025702",
+        "06075025800",
+        "06075026002",
+        "06075026003",
+        "06075026301",
+        "06075026302",
+        "06075026402",
+        "06075026403",
+        "06075026404",
+        "06075030101",
+        "06075030102",
+        "06075030301",
+        "06075030302",
+        "06075030400",
+        "06075030500",
+        "06075030600",
+        "06075030700",
+        "06075030800",
+        "06075030900",
+        "06075031000",
+        "06075031100",
+        "06075031201",
+        "06075031202",
+        "06075031301",
+        "06075031302",
+        "06075031402",
+        "06075033001",
+        "06075033002",
+        "06075033100",
+        "06075035201",
+        "06075035202",
+        "06075035400",
+        "06075042602",
+        "06075042800",
+        "06075047600",
+        "06075047702",
+        "06075047904",
+        "06075060100",
+        "06075060400",
+        "06075060502",
+        "06075060701",
+        "06075060702",
+        "06075060703",
+        "06075061000",
+        "06075061101",
+        "06075061102",
+        "06075061200",
+        "06075061401",
+        "06075061402",
+        "06075061501",
+        "06075061502",
+        "06075061503",
+        "06075061504",
+        "06075061506",
+        "06075061507",
+        "06075061508",
+        "06075980200",
+        "06075980300",
+        "06075980501",
+        "06075980600",
+        "06075980900"
+      ],
+      "reference_only": [],
+      "other_only": []
+    }
+  },
+  "annotation_policy": "Numeric estimates exclude open-ended medians. The estimate_annotation column retains their Census interval. Source code columns preserve exceptional values.",
+  "limitations": "Five-year periods overlap. Nominal release-year income values are not adjusted to a common dollar year. No cross-vintage tract change calculation or implicit crosswalk.",
+  "retrieval_date": "2026-11-27",
+  "output_sha256": {
+    "sf_tracts_2022.geojson": "b7c0c47aa8d783252be49429d65445666c00d61de59fde4c88ecaa5b01e6973e",
+    "sf_tracts_2023.geojson": "942d92774f2cbfe6cfedb1c501c71e1b51a6851fadd54b939ae9b5166c74b1de",
+    "sf_tracts_2024.geojson": "52433df3931156d399a623ac1b2599ddd960a89360a2ebffad9fe0be2470f639",
+    "acs_history.csv": "c1bed852dc4266e3ea4818359f54eabfa4b3354d8d071b0a1793002b78261f63"
+  }
+}

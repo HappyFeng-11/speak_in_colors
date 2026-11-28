@@ -1,15 +1,7 @@
-# Changelog
+# Speak In Colors 1.0.0
 
-## 1.0.0 — Phase 1, local development
+An Open Geospatial Research Initiative by Speak In Colors. Founded and led by Lanjun Feng, project lead and developer. Prepared for the first public release. Publication date and hosted URL will be recorded after anonymous verification.
 
-- Added the seven-page Streamlit application and the San Francisco People explorer.
-- Added tract selection, switchable demographic layers, opacity, a linked distribution chart, and CSV and GeoJSON downloads.
-- Reserved the Environment and Opportunity modules for the next two releases.
-- Adopted Census tract GEOIDs as text keys for reproducible joins and future cross-module analysis.
+Explore population, urban environments and resource distributions within San Francisco County through three linked atlases. The public edition includes ACS observations with source definitions, three historical five-year releases, native Census boundaries, tree and park data, facilities, public transport stop records and workplace jobs. Five research packages retain the periods and geographic units of their members. Open Data provides reproducible extracts and provenance. Research compares population-weighted and equal-tract summaries.
 
-## 1.0.1 — 2026-11-26
-
-- Audited both ACS tables and the 2023 boundary archive. Recorded source and output checksums, row counts, excluded records and the retained tract with undefined shares.
-- Added an offline-verifiable raw cache, a module-based catalog on Open Data and the repository catalog register.
-- Added pytest release gates, Ruff, contributor review instructions and GitHub Actions checks for future pushes and pull requests.
-- Replaced a broken Census citation link with the official data citation guidance.
+CalEnviroScreen files remain available from California OEHHA. Public project downloads exclude their tract values. ACS uncertainty, open-ended estimates, overlapping windows and geographic differences limit comparisons. Berkeley and Oakland are planned. AGPL-3.0-only applies to project code; consult THIRD_PARTY.md for other material. Owner scientific review remains separate from software testing.

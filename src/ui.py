@@ -29,4 +29,4 @@ def planned(name, detail):
     color, summary = MODULES[name]
     mast("Research modules", name, summary)
     st.html(f'<section class="module" style="--accent:{color}"><h3>Under development</h3><p>{detail}</p></section>')
-    st.page_link("pages/research.py", label="View research roadmap →")
+    st.page_link("views/research.py", label="View research roadmap →")

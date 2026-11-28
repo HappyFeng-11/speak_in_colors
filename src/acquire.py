@@ -35,7 +35,7 @@ def table_records(lines, fields):
 
 def geometries(archive):
     with ZipFile(archive) as z:
-        with z.open("cb_2023_06_tract_500k.kml") as kml:
+        with z.open(Path(archive).with_suffix(".kml").name) as kml:
             for _, place in ET.iterparse(kml, events=("end",)):
                 if not place.tag.endswith("}Placemark"):
                     continue

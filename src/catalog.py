@@ -17,8 +17,11 @@ def markdown():
              "VERIFIED entries have passed their stated checks. UNDER REVIEW means acquisition has started and validation is incomplete. "
              "PLANNED entries describe future work. DEPRECATED entries identify retired versions. "
              "",
+             "Public distribution decisions are listed in [the release inventory](audit/release-data.csv).", "",
              "Retrieval and processing dates use America/Los_Angeles. Input and output hashes are in "
-             "[the release manifest](../data/provenance.json). The published tract download contains Census data only.", ""]
+             "[the baseline manifest](../data/provenance.json), "
+             "[the ACS supplement manifest](../data/acs_indicators.json), and "
+             "[the local datasets manifest](../data/local_indicators.json).", ""]
     for module in MODULES:
         lines += [f"## {module}", ""]
         for row in entries():

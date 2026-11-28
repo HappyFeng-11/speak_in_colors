@@ -1,0 +1,31 @@
+{
+  "source": "https://data.sf.gov/d/gtr9-ntp6",
+  "license": {
+    "name": "Open Data Commons Public Domain Dedication and License",
+    "termsLink": "http://opendatacommons.org/licenses/pddl/1.0/"
+  },
+  "metadata_endpoint": "https://data.sf.gov/api/views/gtr9-ntp6.json",
+  "metadata_sha256": "480f4504c53e57135edca3b298fa8905a053528867050fc09efaa745be64985e",
+  "rows_updated_epoch": 1795752530,
+  "provider": "San Francisco Recreation and Parks Department",
+  "type": "Recreation and Parks property inventory",
+  "period": "November 2026 extract",
+  "urls": [
+    "https://data.sf.gov/resource/gtr9-ntp6.geojson?$limit=50000"
+  ],
+  "input_sha256": {
+    "parks.geojson": "228860af1493ae986618ad29d0f7abb03492a9aa8338b1b3c04a47d487fbdc81"
+  },
+  "source_rows": 255,
+  "missing_geometry": 0,
+  "repaired_geometry": 8,
+  "output_rows": 242,
+  "boundary_sha256": "e06c389b326310ae3babda067cbfa243a39a9f904d158e81c988b0552d73c6b6",
+  "crs": "EPSG:3310 California Albers equal-area",
+  "method": "Project, clip per tract, and union overlaps before summing square meters.",
+  "limitations": "Area share uses the generalized cartographic tract polygon including any enclosed water. Park properties include mixed land uses. Historical canopy is a mapped study snapshot.",
+  "retrieval_date": "2026-11-27",
+  "output_sha256": {
+    "sf_land.csv": "867f14d39b17074fa6a00e5e6b242cb25a8dff3df817f9c38e24216b8f73448b"
+  }
+}

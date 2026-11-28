@@ -183,3 +183,9 @@ cython_debug/
 .python-runtime/
 data/raw/
 .streamlit/secrets.toml
+
+.venv-next/
+.env.*
+.streamlit/secrets.*.toml
+data/sf_pollution.csv
+data/sf_exposure.csv

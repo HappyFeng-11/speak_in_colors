@@ -17,7 +17,7 @@ def check(url):
 
 
 if __name__ == "__main__":
-    pages = [*ROOT.glob("docs/*.md"), ROOT / "pages/about.py", ROOT / "pages/open_data.py"]
+    pages = [*ROOT.glob("docs/*.md"), ROOT / "views/about.py", ROOT / "views/open_data.py"]
     urls = {url for page in pages for url in re.findall(r'https://[^\s)>"\x27]+', page.read_text())
             if "{" not in url}
     with ThreadPoolExecutor(max_workers=4) as pool:

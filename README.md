@@ -1,47 +1,46 @@
 # Speak In Colors
 
-Mapping Diversity. Revealing Disparities.
+**Mapping Diversity. Revealing Disparities.**
 
-A local Streamlit research application exploring San Francisco through the People, Environment, and Opportunity modules. Phase 1 implements the People atlas.
+**An Open Geospatial Research Initiative by Speak In Colors.**
 
-## Launch locally
+Speak In Colors is an open geospatial research project by Speak In Colors, a public-interest organization founded and led by Lanjun Feng. The organization uses open data, geographic research and public education to make urban geography accessible. Lanjun Feng is the founder, project lead and developer, and an undergraduate student in geography at the University of California, Berkeley. [Organization Website](https://speakincolors.wordpress.com/)
 
-Run these commands from the repository root. The tested environment uses CPython 3.9 on macOS. On the prepared checkout, start with the last command.
+The initiative explores racial and ethnic diversity, urban environments, public resources and spatial equity. The project grew out of the work of finding, cleaning and matching data in a UC Berkeley CYPLAN 101 group project. San Francisco County is the first study area. Berkeley and Oakland are planned.
 
-```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install -c constraints.txt -r requirements.txt
-.venv/bin/python -m streamlit run app.py
-```
+## Explore
 
-Open the local address printed by Streamlit, normally http://127.0.0.1:8501. Use Ctrl+C to stop the server. The project configuration binds it to loopback. The basemap requests tiles from OpenStreetMap and displays the contributor attribution on the map.
+Choose San Francisco in Explore, then enter People, Environment or Opportunity. Try CT 101.02 or GEOID `06075010102`. Select an indicator and compare the map, profile and distribution. Research illustrates the difference between population weighting and equal weighting of tracts. Open Data provides CSV, GeoJSON, metadata, passports and five research packages. Keep GEOIDs as text when importing data.
 
-## Work with the atlas
+**Live website:** public deployment and anonymous verification are pending.
 
-Open **People**, choose a layer and select a tract on the map or by its 11-digit GEOID. The outline, statistics and histogram marker identify the selection. Clear the tract field to return to the county distribution. **Open Data** provides the snapshot, definitions and downloads. When importing the CSV into GIS or a spreadsheet, set the GEOID column to text to preserve its leading zero.
+## Scientific data and methods
 
-## Maintain the project
+ACS estimates retain sampling uncertainty and the statistical universe of each variable. Adjacent five-year samples overlap. Native Census geography is preserved. Public environment layers cover tree inventory records, historical canopy and park property area. Public resources include municipal inventory, scheduled stop records and workplace jobs. Facility counts alone cannot establish access or operating status. The public edition links to OEHHA for CalEnviroScreen data. See the [catalog](docs/DATA_CATALOG.md), [release inventory](docs/audit/release-data.csv) and [photo credits](docs/CITY_COVERS.md).
 
-- See [data sources and acquisition](docs/data.md) for vintage, fields, limitations and refresh instructions. Review changes in coverage, missing values, and geometry before accepting refreshed data.
-- Run `.venv/bin/python -m pytest -q` from the root after changing code or data.
-- `app.py` registers navigation. `pages/` contains public views. `src/` contains acquisition, analysis, cartography and shared interface code. `assets/` holds the visual styles and `data/` holds the processed snapshot.
-- Use `notebooks/` for exploratory work, `models/` for future GeoAI and `lidar/` for point-cloud workflows. Install dependencies when their phase begins.
-- Read [AGENTS.md](AGENTS.md) before extending the platform and record major changes in [CHANGELOG.md](CHANGELOG.md). Preserve year, geography, denominators and source identifiers for future joins.
+## Installation, usage and tests
 
-## Quality and reproducibility
+From the project directory, with Python 3.12:
 
-Install the QA tools alongside the application in the isolated environment. Constraints record all versions from the validated macOS environment. Platform-specific dependencies may differ on Linux. The CI job targets Python 3.11.
+~~~sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-dev.txt
+.venv/bin/python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8525
+~~~
 
-```sh
-.venv/bin/python -m pip install -c constraints.txt -r requirements-dev.txt
+Use the local URL printed by Streamlit. Visitors to a hosted instance only need a browser. app.py registers nine routes; views/ contains page renderers; src/ handles acquisition, validation, spatial operations and presentation. Streamlit reads reviewed publications from data/ on demand. Basemap tiles are fetched by the browser. See the [architecture](docs/WEBSITE_ARCHITECTURE.md).
+
+~~~sh
 .venv/bin/ruff check .
 .venv/bin/python -m pytest -q
 .venv/bin/python -m src.acquire --verify
 .venv/bin/python -m src.acquire --offline --verify
-```
+~~~
 
-The first rebuild retrieves the three official files into ignored `data/raw/`. The second reads that cache. Both compare SHA-256 values and rebuild the output before comparing it with the reviewed GeoJSON. To restore the reviewed output when the local copy is missing or damaged, omit `--verify`. For a new release, stage it separately and review raw checksums, coverage, analysis and licensing before updating the manifest, catalog and regression values.
+The first reconstruction fetches official Census sources. The offline verification uses the retained input cache. The website itself does not require these downloads. Consult the [baseline definitions](docs/data.md) and per-release manifests for original sources, periods, exclusions and hashes. Native boundaries and individual source licenses limit comparisons and reuse.
 
-Edit the [catalog CSV](data/data_catalog.csv) and run `.venv/bin/python -m src.catalog` to regenerate the [data catalog](docs/DATA_CATALOG.md). Use `.venv/bin/python scripts/check_links.py` for the opt-in online link check. The [QA report](docs/QA_REPORT.md) and [progress record](docs/PROGRESS.md) distinguish local evidence and remaining checks.
+## Contributing, citation and license
 
-For the existing uv-created environment, install QA dependencies with `UV_CACHE_DIR=.uv-cache uv pip install -c constraints.txt -r requirements-dev.txt`. Run `.venv/bin/python scripts/check_advisories.py` to query release-specific PyPI advisory records. It exits nonzero if any installed reference version has a published advisory.
+See [contributor guidelines](CONTRIBUTING.md) and [citation metadata](CITATION.cff). Version 1.0.0 is an early research website. Copyright © 2026 Lanjun Feng for original code that Lanjun Feng owns and has authority to license. That code is offered under [GNU AGPL v3.0 only](LICENSE). Third-party data, photographs, fonts, software and map services retain their respective terms. No trademark or logo rights are granted under this code license. Retain upstream notices. [Third-party terms](docs/THIRD_PARTY.md).
+
+AI tools assisted with implementation, debugging, documentation and automated verification. Lanjun Feng defined the design, release boundaries and research direction. Scientific interpretation remains subject to independent review. [Contribution record](docs/AI_USAGE.md).

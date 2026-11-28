@@ -84,7 +84,7 @@ def test_catalog_browsing_and_downloads(monkeypatch):
         return original(widget, label, data, file_name, *args, **kwargs)
 
     monkeypatch.setattr(DeltaGenerator, "download_button", capture)
-    app = AppTest.from_file(str(ROOT / "app.py")).run().switch_page("pages/open_data.py").run()
+    app = AppTest.from_file(str(ROOT / "app.py")).run().switch_page("views/open_data.py").run()
     assert not app.exception
     _, frame = load_data()
     exported = pd.read_csv(io.StringIO(payloads["sf-tract-statistics.csv"]), dtype={"geoid": str})
@@ -95,8 +95,17 @@ def test_catalog_browsing_and_downloads(monkeypatch):
         assert not app.exception
         expected = [f"{r['dataset']} · {r['status']}" for r in entries() if r["module"] == module]
         assert [w.label for w in app.expander] == expected
-        if module != "People":
-            assert not app.get("download_button")
+        expected_files = {
+            "People": ("acs_indicators.csv", "acs_indicators.json"),
+            "Environment": ("sf_pollution.csv", "sf_trees_by_tract.csv", "local_indicators.json"),
+            "Opportunity": ("sf_facilities.csv", "sf_facilities_by_tract.csv", "local_indicators.json"),
+        }
+        from src.backend import PUBLIC_RELEASE
+        if PUBLIC_RELEASE and module == "Environment":
+            assert "sf_pollution.csv" not in payloads
+            expected_files[module] = ("sf_trees_by_tract.csv", "local_indicators.json")
+        for filename in expected_files[module]:
+            assert payloads[filename] == (ROOT / "data" / filename).read_bytes()
 
 
 def test_linked_map_click_and_clear(monkeypatch):
@@ -107,14 +116,14 @@ def test_linked_map_click_and_clear(monkeypatch):
     point = shape(polygon["geometry"]).representative_point()
     event = {"last_clicked": {"lat": point.y, "lng": point.x}}
     monkeypatch.setattr(streamlit_folium, "st_folium", lambda *args, **kwargs: event)
-    app = AppTest.from_file(str(ROOT / "app.py")).run().switch_page("pages/people.py").run()
+    app = AppTest.from_file(str(ROOT / "app.py")).run().switch_page("views/people.py").run()
     assert not app.exception
-    assert app.selectbox[1].value == polygon["id"]
+    assert app.selectbox(key="tract").value == polygon["id"]
     assert len(app.metric) == 3
     event.clear()
     for layer in LAYERS:
-        app.selectbox[0].set_value(layer).run()
+        app.selectbox(key="atlas_indicator").set_value(layer).run()
         assert not app.exception
-    app.selectbox[1].set_value(None).run()
+    app.selectbox(key="tract").set_value(None).run()
     assert not app.metric
     assert len(frame) == 242

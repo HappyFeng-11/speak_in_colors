@@ -8,9 +8,15 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Verify public distribution boundaries
+        run: |
+          test -f data/PUBLIC_RELEASE
+          for f in data/raw data/sf_pollution.csv data/sf_exposure.csv data/sf_exposure.json .streamlit/secrets.toml; do
+            test ! -e "$f"
+          done
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
           cache: pip
           cache-dependency-path: |
             requirements.txt

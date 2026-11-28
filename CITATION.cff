@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the version of the software used and cite each source dataset separately."
+title: Speak In Colors
+type: software
+version: "1.0.0"
+authors:
+  - given-names: Lanjun
+    family-names: Feng
+    affiliation: University of California, Berkeley
+repository-code: https://github.com/HappyFeng-11/speak_in_colors
+license: AGPL-3.0-only
+abstract: An open geospatial research initiative by Speak In Colors focusing on racial diversity and spatial equity in San Francisco.

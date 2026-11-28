@@ -1,0 +1,3201 @@
+{
+  "period": "2019–2023",
+  "theme": "People",
+  "provider": "U.S. Census Bureau",
+  "license": "U.S. government public domain",
+  "crs": "Nonspatial; tract IDs link to GENZ2023 CRS84",
+  "retrieval_timezone": "America/Los_Angeles",
+  "boundary_sha256": "e06c389b326310ae3babda067cbfa243a39a9f904d158e81c988b0552d73c6b6",
+  "mapped_tracts": 242,
+  "excluded_tracts": [
+    "06075990100",
+    "06075990200"
+  ],
+  "annotation_policy": "Numeric estimates exclude open-ended medians. The estimate_annotation column retains their Census interval. Source code columns preserve exceptional values.",
+  "limitations": "Shares are descriptive. MOEs apply to published estimates, not derived shares.",
+  "tables": {
+    "B03002": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b03002.dat",
+      "sha256": "cae53cb92e7ca446e990dde45b4d767e6399badf117b805503b2ba0bdcdf3a9c",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B03002.json",
+      "metadata_sha256": "4ff54af6df4255bdae85a9031ba053dfa845dfdd32739c0b61562155615ccfed"
+    },
+    "B05002": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b05002.dat",
+      "sha256": "48bbc708638cc7d83d63bd003f6c0517d75888c16a47c8248e737ce5fcb02ceb",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B05002.json",
+      "metadata_sha256": "074d0ae1a2e8036b2dd3fec89218f96e79a68bd9185be26281de02950197aa3d"
+    },
+    "C16001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c16001.dat",
+      "sha256": "895422f304c56dde8038269259ebe03bb28407be325adfa48d7e5e2292b055fe",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/C16001.json",
+      "metadata_sha256": "11989a6ca6eb7317842a0cf54d6434b7252d2e013ba94b622dae0aed53163acd"
+    },
+    "B01001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b01001.dat",
+      "sha256": "dc68a9b588cea042c73dfb4e5cd5e896a6f6c404a3e75be70a99dc514ed7bc35",
+      "source_rows": 616634,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B01001.json",
+      "metadata_sha256": "361dab49e9df46d0bf6a80f46cdb4e7c1185b8ff475cef1968616ec630c027a9"
+    },
+    "B19013": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b19013.dat",
+      "sha256": "c9007017b7bb29ba758c77612ec9a4a0b897a4ed931d527754629866f580a110",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B19013.json",
+      "metadata_sha256": "44dd3590b59a19c32cb09ae70a24a1cfbb2c65af5d164ed81065e1ff7689e648"
+    },
+    "B17001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b17001.dat",
+      "sha256": "578e998daf0823a16e923e937cdff470392fcdd5fc1b0f963487ba5672c1c0b7",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B17001.json",
+      "metadata_sha256": "2f02ea85593de9ce072403647e652c30cfeb5414e83504e17816be046d01406e"
+    },
+    "B15003": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b15003.dat",
+      "sha256": "2ba9e96ef098d313f24596943016e6c3ee837baa444278b5e3c37dadb4115f7e",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B15003.json",
+      "metadata_sha256": "9c008c3c965be93504d9e26288ae7026095e8a72ca1830c99abac9d17471ecdb"
+    },
+    "B25003": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b25003.dat",
+      "sha256": "c8d9f1e89343695c6e453216d762c4a856a91556fa32f742dc782935bd7adae6",
+      "source_rows": 616634,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25003.json",
+      "metadata_sha256": "d6b275be343197653edbb28c31bb77357fc212392be4e61291f5d3a62f05a003"
+    },
+    "B25064": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b25064.dat",
+      "sha256": "8b887d1e102916ef12718e51a29ae303a562a1d7ac545756bfb6a76e3d7b96b7",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25064.json",
+      "metadata_sha256": "9aa3fffef67d91ca2bcb21cea674cd117b4f0d25b4d84a9e0f227fbc1b5c04d0"
+    },
+    "B08301": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b08301.dat",
+      "sha256": "8263901a28b8dc2cd3bfa287c1365244f54f6405eb0cef926fac67ff095f2260",
+      "source_rows": 616634,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B08301.json",
+      "metadata_sha256": "8007fcb214714b1b693ef52ffe20e96a8b581ddaa2d2bbf1b07a3d2b46a579c3"
+    },
+    "B08303": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b08303.dat",
+      "sha256": "8dc1b696d93c28a684784281211cf4e5011f01d9ca84694df2d7fb3b4ad84f51",
+      "source_rows": 616634,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B08303.json",
+      "metadata_sha256": "3cd9a73f69e69709b9fee28606898cde184e178daea1e299413c47b341ace3d7"
+    }
+  },
+  "indicators": {
+    "B03002_001E": {
+      "table": "B03002",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Race",
+      "label": "Total:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03002_001E",
+      "moe_field": "B03002_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 1,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B03002_003E": {
+      "table": "B03002",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Race",
+      "label": "Total: › Not Hispanic or Latino: › White alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03002_003E",
+      "moe_field": "B03002_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03002_004E": {
+      "table": "B03002",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Race",
+      "label": "Total: › Not Hispanic or Latino: › Black or African American alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03002_004E",
+      "moe_field": "B03002_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03002_005E": {
+      "table": "B03002",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Race",
+      "label": "Total: › Not Hispanic or Latino: › American Indian and Alaska Native alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03002_005E",
+      "moe_field": "B03002_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03002_006E": {
+      "table": "B03002",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Race",
+      "label": "Total: › Not Hispanic or Latino: › Asian alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03002_006E",
+      "moe_field": "B03002_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03002_007E": {
+      "table": "B03002",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Race",
+      "label": "Total: › Not Hispanic or Latino: › Native Hawaiian and Other Pacific Islander alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03002_007E",
+      "moe_field": "B03002_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03002_008E": {
+      "table": "B03002",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Race",
+      "label": "Total: › Not Hispanic or Latino: › Some other race alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03002_008E",
+      "moe_field": "B03002_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03002_009E": {
+      "table": "B03002",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Race",
+      "label": "Total: › Not Hispanic or Latino: › Two or more races:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03002_009E",
+      "moe_field": "B03002_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03002_012E": {
+      "table": "B03002",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Race",
+      "label": "Total: › Hispanic or Latino:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03002_012E",
+      "moe_field": "B03002_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 1,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05002_001E": {
+      "table": "B05002",
+      "category": "Nativity",
+      "description": "Place of Birth by Nativity and Citizenship Status",
+      "label": "Total:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B05002_001E",
+      "moe_field": "B05002_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 1,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B05002_002E": {
+      "table": "B05002",
+      "category": "Nativity",
+      "description": "Place of Birth by Nativity and Citizenship Status",
+      "label": "Total: › Native:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B05002_002E",
+      "moe_field": "B05002_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05002_013E": {
+      "table": "B05002",
+      "category": "Nativity",
+      "description": "Place of Birth by Nativity and Citizenship Status",
+      "label": "Total: › Foreign-born:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B05002_013E",
+      "moe_field": "B05002_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05002_014E": {
+      "table": "B05002",
+      "category": "Nativity",
+      "description": "Place of Birth by Nativity and Citizenship Status",
+      "label": "Total: › Foreign-born: › Naturalized U.S. citizen",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B05002_014E",
+      "moe_field": "B05002_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05002_021E": {
+      "table": "B05002",
+      "category": "Nativity",
+      "description": "Place of Birth by Nativity and Citizenship Status",
+      "label": "Total: › Foreign-born: › Not a U.S. citizen",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B05002_021E",
+      "moe_field": "B05002_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_001E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_001E",
+      "moe_field": "C16001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "C16001_002E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Speak only English",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_002E",
+      "moe_field": "C16001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_003E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Spanish:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_003E",
+      "moe_field": "C16001_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_004E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Spanish: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_004E",
+      "moe_field": "C16001_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_005E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Spanish: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_005E",
+      "moe_field": "C16001_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_006E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › French, Haitian, or Cajun:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_006E",
+      "moe_field": "C16001_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_007E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › French, Haitian, or Cajun: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_007E",
+      "moe_field": "C16001_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_008E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › French, Haitian, or Cajun: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_008E",
+      "moe_field": "C16001_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_009E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › German or other West Germanic languages:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_009E",
+      "moe_field": "C16001_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_010E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › German or other West Germanic languages: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_010E",
+      "moe_field": "C16001_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_011E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › German or other West Germanic languages: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_011E",
+      "moe_field": "C16001_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_012E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Russian, Polish, or other Slavic languages:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_012E",
+      "moe_field": "C16001_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_013E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Russian, Polish, or other Slavic languages: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_013E",
+      "moe_field": "C16001_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_014E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Russian, Polish, or other Slavic languages: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_014E",
+      "moe_field": "C16001_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_015E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Other Indo-European languages:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_015E",
+      "moe_field": "C16001_015M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_016E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Other Indo-European languages: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_016E",
+      "moe_field": "C16001_016M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_017E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Other Indo-European languages: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_017E",
+      "moe_field": "C16001_017M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_018E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Korean:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_018E",
+      "moe_field": "C16001_018M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_019E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Korean: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_019E",
+      "moe_field": "C16001_019M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_020E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Korean: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_020E",
+      "moe_field": "C16001_020M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_021E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Chinese (incl. Mandarin, Cantonese):",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_021E",
+      "moe_field": "C16001_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_022E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Chinese (incl. Mandarin, Cantonese): › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_022E",
+      "moe_field": "C16001_022M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_023E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Chinese (incl. Mandarin, Cantonese): › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_023E",
+      "moe_field": "C16001_023M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_024E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Vietnamese:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_024E",
+      "moe_field": "C16001_024M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_025E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Vietnamese: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_025E",
+      "moe_field": "C16001_025M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_026E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Vietnamese: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_026E",
+      "moe_field": "C16001_026M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_027E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Tagalog (incl. Filipino):",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_027E",
+      "moe_field": "C16001_027M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_028E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Tagalog (incl. Filipino): › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_028E",
+      "moe_field": "C16001_028M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_029E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Tagalog (incl. Filipino): › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_029E",
+      "moe_field": "C16001_029M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_030E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Other Asian and Pacific Island languages:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_030E",
+      "moe_field": "C16001_030M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_031E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Other Asian and Pacific Island languages: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_031E",
+      "moe_field": "C16001_031M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_032E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Other Asian and Pacific Island languages: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_032E",
+      "moe_field": "C16001_032M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_033E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Arabic:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_033E",
+      "moe_field": "C16001_033M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_034E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Arabic: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_034E",
+      "moe_field": "C16001_034M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_035E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Arabic: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_035E",
+      "moe_field": "C16001_035M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_036E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Other and unspecified languages:",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_036E",
+      "moe_field": "C16001_036M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_037E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Other and unspecified languages: › Speak English \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_037E",
+      "moe_field": "C16001_037M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C16001_038E": {
+      "table": "C16001",
+      "category": "Language",
+      "description": "Language Spoken at Home for the Population 5 Years and Over",
+      "label": "Total: › Other and unspecified languages: › Speak English less than \"very well\"",
+      "universe": "Population 5 years and over",
+      "unit": "people",
+      "value_field": "C16001_038E",
+      "moe_field": "C16001_038M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C16001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_001E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_001E",
+      "moe_field": "B01001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 1,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B01001_002E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_002E",
+      "moe_field": "B01001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_003E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › Under 5 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_003E",
+      "moe_field": "B01001_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_004E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 5 to 9 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_004E",
+      "moe_field": "B01001_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_005E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 10 to 14 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_005E",
+      "moe_field": "B01001_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_006E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 15 to 17 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_006E",
+      "moe_field": "B01001_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_007E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 18 and 19 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_007E",
+      "moe_field": "B01001_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_008E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 20 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_008E",
+      "moe_field": "B01001_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_009E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 21 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_009E",
+      "moe_field": "B01001_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_010E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 22 to 24 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_010E",
+      "moe_field": "B01001_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_011E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 25 to 29 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_011E",
+      "moe_field": "B01001_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_012E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 30 to 34 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_012E",
+      "moe_field": "B01001_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_013E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 35 to 39 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_013E",
+      "moe_field": "B01001_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_014E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 40 to 44 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_014E",
+      "moe_field": "B01001_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_015E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 45 to 49 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_015E",
+      "moe_field": "B01001_015M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_016E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 50 to 54 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_016E",
+      "moe_field": "B01001_016M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_017E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 55 to 59 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_017E",
+      "moe_field": "B01001_017M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_018E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 60 and 61 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_018E",
+      "moe_field": "B01001_018M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_019E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 62 to 64 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_019E",
+      "moe_field": "B01001_019M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_020E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 65 and 66 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_020E",
+      "moe_field": "B01001_020M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_021E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 67 to 69 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_021E",
+      "moe_field": "B01001_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_022E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 70 to 74 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_022E",
+      "moe_field": "B01001_022M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_023E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 75 to 79 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_023E",
+      "moe_field": "B01001_023M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_024E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 80 to 84 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_024E",
+      "moe_field": "B01001_024M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_025E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Male: › 85 years and over",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_025E",
+      "moe_field": "B01001_025M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_026E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_026E",
+      "moe_field": "B01001_026M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_027E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › Under 5 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_027E",
+      "moe_field": "B01001_027M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_028E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 5 to 9 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_028E",
+      "moe_field": "B01001_028M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_029E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 10 to 14 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_029E",
+      "moe_field": "B01001_029M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_030E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 15 to 17 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_030E",
+      "moe_field": "B01001_030M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_031E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 18 and 19 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_031E",
+      "moe_field": "B01001_031M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_032E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 20 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_032E",
+      "moe_field": "B01001_032M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_033E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 21 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_033E",
+      "moe_field": "B01001_033M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_034E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 22 to 24 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_034E",
+      "moe_field": "B01001_034M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_035E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 25 to 29 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_035E",
+      "moe_field": "B01001_035M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_036E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 30 to 34 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_036E",
+      "moe_field": "B01001_036M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_037E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 35 to 39 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_037E",
+      "moe_field": "B01001_037M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_038E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 40 to 44 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_038E",
+      "moe_field": "B01001_038M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_039E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 45 to 49 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_039E",
+      "moe_field": "B01001_039M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_040E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 50 to 54 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_040E",
+      "moe_field": "B01001_040M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_041E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 55 to 59 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_041E",
+      "moe_field": "B01001_041M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_042E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 60 and 61 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_042E",
+      "moe_field": "B01001_042M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_043E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 62 to 64 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_043E",
+      "moe_field": "B01001_043M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_044E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 65 and 66 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_044E",
+      "moe_field": "B01001_044M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_045E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 67 to 69 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_045E",
+      "moe_field": "B01001_045M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_046E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 70 to 74 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_046E",
+      "moe_field": "B01001_046M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_047E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 75 to 79 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_047E",
+      "moe_field": "B01001_047M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_048E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 80 to 84 years",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_048E",
+      "moe_field": "B01001_048M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B01001_049E": {
+      "table": "B01001",
+      "category": "Population",
+      "description": "Sex by Age",
+      "label": "Total: › Female: › 85 years and over",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B01001_049E",
+      "moe_field": "B01001_049M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B01001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B19013_001E": {
+      "table": "B19013",
+      "category": "Income & Poverty",
+      "description": "Median Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Median household income in the past 12 months (in 2023 inflation-adjusted dollars)",
+      "universe": "Households",
+      "unit": "2023 inflation-adjusted USD",
+      "value_field": "B19013_001E",
+      "moe_field": "B19013_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 11,
+        "moes": 11,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B17001_001E": {
+      "table": "B17001",
+      "category": "Income & Poverty",
+      "description": "Poverty Status in the Past 12 Months by Sex by Age",
+      "label": "Total:",
+      "universe": "Population for whom poverty status is determined",
+      "unit": "people",
+      "value_field": "B17001_001E",
+      "moe_field": "B17001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B17001_002E": {
+      "table": "B17001",
+      "category": "Income & Poverty",
+      "description": "Poverty Status in the Past 12 Months by Sex by Age",
+      "label": "Total: › Income in the past 12 months below poverty level:",
+      "universe": "Population for whom poverty status is determined",
+      "unit": "people",
+      "value_field": "B17001_002E",
+      "moe_field": "B17001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B17001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B15003_001E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total:",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_001E",
+      "moe_field": "B15003_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B15003_016E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › 12th grade, no diploma",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_016E",
+      "moe_field": "B15003_016M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B15003_017E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › Regular high school diploma",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_017E",
+      "moe_field": "B15003_017M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B15003_018E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › GED or alternative credential",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_018E",
+      "moe_field": "B15003_018M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B15003_019E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › Some college, less than 1 year",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_019E",
+      "moe_field": "B15003_019M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B15003_020E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › Some college, 1 or more years, no degree",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_020E",
+      "moe_field": "B15003_020M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B15003_021E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › Associate's degree",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_021E",
+      "moe_field": "B15003_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B15003_022E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › Bachelor's degree",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_022E",
+      "moe_field": "B15003_022M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B15003_023E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › Master's degree",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_023E",
+      "moe_field": "B15003_023M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B15003_024E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › Professional school degree",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_024E",
+      "moe_field": "B15003_024M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B15003_025E": {
+      "table": "B15003",
+      "category": "Education",
+      "description": "Educational Attainment for the Population 25 Years and Over",
+      "label": "Total: › Doctorate degree",
+      "universe": "Population 25 years and over",
+      "unit": "people",
+      "value_field": "B15003_025E",
+      "moe_field": "B15003_025M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B15003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B25003_001E": {
+      "table": "B25003",
+      "category": "Housing",
+      "description": "Tenure",
+      "label": "Total:",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25003_001E",
+      "moe_field": "B25003_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B25003_002E": {
+      "table": "B25003",
+      "category": "Housing",
+      "description": "Tenure",
+      "label": "Total: › Owner occupied",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25003_002E",
+      "moe_field": "B25003_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25003_003E": {
+      "table": "B25003",
+      "category": "Housing",
+      "description": "Tenure",
+      "label": "Total: › Renter occupied",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25003_003E",
+      "moe_field": "B25003_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25003_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25064_001E": {
+      "table": "B25064",
+      "category": "Housing",
+      "description": "Median Gross Rent (Dollars)",
+      "label": "Median gross rent",
+      "universe": "Renter-occupied housing units paying cash rent",
+      "unit": "USD per month",
+      "value_field": "B25064_001E",
+      "moe_field": "B25064_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 28,
+        "moes": 28,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B08301_001E": {
+      "table": "B08301",
+      "category": "Commuting",
+      "description": "Means of Transportation to Work",
+      "label": "Total:",
+      "universe": "Workers 16 years and over",
+      "unit": "workers",
+      "value_field": "B08301_001E",
+      "moe_field": "B08301_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B08301_003E": {
+      "table": "B08301",
+      "category": "Commuting",
+      "description": "Means of Transportation to Work",
+      "label": "Total: › Car, truck, or van: › Drove alone",
+      "universe": "Workers 16 years and over",
+      "unit": "workers",
+      "value_field": "B08301_003E",
+      "moe_field": "B08301_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08301_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08301_004E": {
+      "table": "B08301",
+      "category": "Commuting",
+      "description": "Means of Transportation to Work",
+      "label": "Total: › Car, truck, or van: › Carpooled:",
+      "universe": "Workers 16 years and over",
+      "unit": "workers",
+      "value_field": "B08301_004E",
+      "moe_field": "B08301_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08301_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08301_010E": {
+      "table": "B08301",
+      "category": "Commuting",
+      "description": "Means of Transportation to Work",
+      "label": "Total: › Public transportation (excluding taxicab):",
+      "universe": "Workers 16 years and over",
+      "unit": "workers",
+      "value_field": "B08301_010E",
+      "moe_field": "B08301_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08301_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08301_018E": {
+      "table": "B08301",
+      "category": "Commuting",
+      "description": "Means of Transportation to Work",
+      "label": "Total: › Bicycle",
+      "universe": "Workers 16 years and over",
+      "unit": "workers",
+      "value_field": "B08301_018E",
+      "moe_field": "B08301_018M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08301_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08301_019E": {
+      "table": "B08301",
+      "category": "Commuting",
+      "description": "Means of Transportation to Work",
+      "label": "Total: › Walked",
+      "universe": "Workers 16 years and over",
+      "unit": "workers",
+      "value_field": "B08301_019E",
+      "moe_field": "B08301_019M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08301_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08301_020E": {
+      "table": "B08301",
+      "category": "Commuting",
+      "description": "Means of Transportation to Work",
+      "label": "Total: › Other means",
+      "universe": "Workers 16 years and over",
+      "unit": "workers",
+      "value_field": "B08301_020E",
+      "moe_field": "B08301_020M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08301_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08301_021E": {
+      "table": "B08301",
+      "category": "Commuting",
+      "description": "Means of Transportation to Work",
+      "label": "Total: › Worked from home",
+      "universe": "Workers 16 years and over",
+      "unit": "workers",
+      "value_field": "B08301_021E",
+      "moe_field": "B08301_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08301_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_001E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total:",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_001E",
+      "moe_field": "B08303_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B08303_002E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › Less than 5 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_002E",
+      "moe_field": "B08303_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_003E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 5 to 9 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_003E",
+      "moe_field": "B08303_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_004E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 10 to 14 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_004E",
+      "moe_field": "B08303_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_005E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 15 to 19 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_005E",
+      "moe_field": "B08303_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_006E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 20 to 24 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_006E",
+      "moe_field": "B08303_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_007E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 25 to 29 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_007E",
+      "moe_field": "B08303_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_008E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 30 to 34 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_008E",
+      "moe_field": "B08303_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_009E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 35 to 39 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_009E",
+      "moe_field": "B08303_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_010E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 40 to 44 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_010E",
+      "moe_field": "B08303_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_011E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 45 to 59 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_011E",
+      "moe_field": "B08303_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_012E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 60 to 89 minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_012E",
+      "moe_field": "B08303_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08303_013E": {
+      "table": "B08303",
+      "category": "Commuting",
+      "description": "Travel Time to Work",
+      "label": "Total: › 90 or more minutes",
+      "universe": "Workers 16 years and over who did not work from home",
+      "unit": "workers",
+      "value_field": "B08303_013E",
+      "moe_field": "B08303_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08303_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    }
+  },
+  "output_sha256": "8748f928529c5fab4a0781301f5fc1d2454a482e69c92bf14d8bf4b6883b63ee",
+  "retrieval_date": "2026-11-27"
+}

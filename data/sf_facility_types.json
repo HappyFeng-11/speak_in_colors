@@ -1,0 +1,23 @@
+{
+  "provider": "City and County of San Francisco; U.S. Census Bureau population denominator",
+  "source": "https://data.sf.gov/d/nc68-ngbr",
+  "license": "PDDL facility inventory; public domain ACS",
+  "input_sha256": {
+    "sf_facilities.csv": "74b344a27012edfd15954ce1ad8213ce4e367b52b2f44d0002f5ce75bc4ac91b",
+    "tracts.geojson": "e06c389b326310ae3babda067cbfa243a39a9f904d158e81c988b0552d73c6b6"
+  },
+  "source_rows": 1350,
+  "period": "2026 facility inventory; 2019–2023 ACS denominator",
+  "definitions": {
+    "library": "Public Library",
+    "school": "School District (Sfusd)",
+    "health": "Public Health",
+    "recreation": "Recreation And Parks"
+  },
+  "method": "Count by source jurisdiction and mapped tract. Divide total by residents and multiply by 1,000.",
+  "limitations": "Jurisdiction is administrative. Operating status, actual branch or campus types, capacity and accessibility require independent evidence. Facility and ACS periods differ.",
+  "retrieval_date": "2026-11-27",
+  "output_sha256": {
+    "sf_facility_types.csv": "6b2ac2e13a4ac8e8d8d9d8219188fbc78b171065e0de1bebee7ce42721c9d2f5"
+  }
+}

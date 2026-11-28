@@ -1,0 +1,6321 @@
+{
+  "period": "2019–2023",
+  "theme": "People",
+  "provider": "U.S. Census Bureau",
+  "license": "U.S. government public domain",
+  "crs": "Nonspatial; tract IDs link to GENZ2023 CRS84",
+  "retrieval_timezone": "America/Los_Angeles",
+  "boundary_sha256": "e06c389b326310ae3babda067cbfa243a39a9f904d158e81c988b0552d73c6b6",
+  "mapped_tracts": 242,
+  "excluded_tracts": [
+    "06075990100",
+    "06075990200"
+  ],
+  "annotation_policy": "Numeric estimates exclude open-ended medians. The estimate_annotation column retains their Census interval. Source code columns preserve exceptional values.",
+  "limitations": "Shares are descriptive. MOEs apply to published estimates, not derived shares.",
+  "tables": {
+    "B02001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b02001.dat",
+      "sha256": "f355425cc181218fefd5d3db164c92cd4a617487a1a3927410bddf26ed26e599",
+      "source_rows": 616634,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B02001.json",
+      "metadata_sha256": "2745d1b8a95736e81a18844b2f60df09eaada111baadb2c9552a98919db8a592"
+    },
+    "B02015": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b02015.dat",
+      "sha256": "f9c0fb0e71280d2a060c826ef126eda602f74f3ede1a92093baea5f8f9fb0280",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B02015.json",
+      "metadata_sha256": "bea62e1ff45c1db8e286f4f6cadb8753692f0a870bf32f6cea8ad5b6e481327a"
+    },
+    "B03001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b03001.dat",
+      "sha256": "40b11f1744af3448fa160bfc65d8ef526274ddbfd6806ac9e76aa0d5cd44cdf9",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B03001.json",
+      "metadata_sha256": "5b3c0d93aa8cb199fc1e94af0375a8a0c1edd22e14e5b6476cf1d912e93ca823"
+    },
+    "B05006": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b05006.dat",
+      "sha256": "3076e4ffa87746f73901a417e107ddd97e56a5d9113205253bde92bb35e55160",
+      "source_rows": 295436,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B05006.json",
+      "metadata_sha256": "1972b0196f01f6323ebef330b32f58481114c2a34876e64f3bed3a6c85ad3c6d"
+    },
+    "B05007": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b05007.dat",
+      "sha256": "30af61b7a9b33839e361fb07c06ac8a6916807ab4010a809fd2909d1ae6a6b18",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B05007.json",
+      "metadata_sha256": "40aecbf05e2ebf5499cc13414744ddff96a221dfa9bf29997d0be1d848e022fe"
+    },
+    "B16002": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b16002.dat",
+      "sha256": "46b3fe61008a9b47bc47cde5a626fd48950416161c81fc9488c1a958ee720206",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B16002.json",
+      "metadata_sha256": "a3f3eeb68e4ad3aee770f8b1cd067dfc06d9e2193fc3c4aa316b67702350fb5f"
+    },
+    "B01002": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b01002.dat",
+      "sha256": "270cb55fea151fde28b30b8658d653f19eea52c953515df83d1459164542be79",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B01002.json",
+      "metadata_sha256": "43748d88b899e273bc2d98cf22a507cd43b196ea776cd69921ef10c521f66cf7"
+    },
+    "B11001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b11001.dat",
+      "sha256": "e7e08fc142c94611413e263f6c33a31cb7b5d6dcd08d76725acd4bbce51b6b01",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B11001.json",
+      "metadata_sha256": "f2891ce79c1867d02b28d16bcda39922ed00b1218cb9b70580819f543e46a297"
+    },
+    "B11016": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b11016.dat",
+      "sha256": "324ce4b2a510477693fdfafe6968b9ceac0fa7aef2097907fa6a54ba9c9d3580",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B11016.json",
+      "metadata_sha256": "a185a6ee9d961aa19234e61277e69ddb683c0b4a424ae2d00955600b6033f1df"
+    },
+    "B19001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b19001.dat",
+      "sha256": "bd4b37357e4aeeb866f86cb55cf78274b380200f39afddd78fabcfd6176106e2",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B19001.json",
+      "metadata_sha256": "1cbb188681fcf625ba097dfd493250ce0f213672a097d9d355c3cd6c6dfd91ff"
+    },
+    "B19301": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b19301.dat",
+      "sha256": "fab116f6034aa9c2eea9ee9d951b8d7d5e23cc07d665571a0c1a7d51efd2ad1e",
+      "source_rows": 540563,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B19301.json",
+      "metadata_sha256": "48673e768fd808994debd0f37fc0f2191cb40d26be8e027ed34fd5e367dd0b12"
+    },
+    "B23025": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b23025.dat",
+      "sha256": "7b2b255b52a04442608579b8a6be60d486200352cec291d8ddb9e80a5741d203",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B23025.json",
+      "metadata_sha256": "97530a7e1e25694e2bbd3a2584ee6ad2d6686cdffad6a174ca06e4cee7b9855d"
+    },
+    "C24010": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c24010.dat",
+      "sha256": "5549456d7cdec0a5d87d304a827dd1fe6af88be4c1cc1319c807200a485a6654",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/C24010.json",
+      "metadata_sha256": "69cfdb5a625d12629996c36564f72d0d152000cb27cd0eae6c9016462886d0f5"
+    },
+    "B14001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b14001.dat",
+      "sha256": "0ab1d078cb70a9253653d164e1a152ee25c02f5bf76caa53520a36d544749554",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B14001.json",
+      "metadata_sha256": "92d4d99e5b496383d601ebdfad8ce21e94df58c05e2818364202a96e073456a9"
+    },
+    "B25001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b25001.dat",
+      "sha256": "dc6f4a1cceb6f1f05d8ef61c0805e820c957bf41fb011851850779b693b67eaf",
+      "source_rows": 616634,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25001.json",
+      "metadata_sha256": "37db69f6b0d44c7eabe85015e6cd42e66e8da79796ab0f13ece83a92848af50e"
+    },
+    "B25002": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b25002.dat",
+      "sha256": "273058283e13022cc765699a26bbc590d6abe94d0f67e04400f6e097bec9087f",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25002.json",
+      "metadata_sha256": "99e5e78cfb63740335128d3440f21880df968f6b303f5e8f239e9faf2549009f"
+    },
+    "B25014": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b25014.dat",
+      "sha256": "6c7b5b56a5b0cabb44c99ca48c9bc7961f6ff347bc658f18eef9212aaee3c8ba",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25014.json",
+      "metadata_sha256": "7b369d26e187d34fe74715f5555aff3a4de62b4f86d8784e1c64be6eb928bf8c"
+    },
+    "B25034": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b25034.dat",
+      "sha256": "3fe7adfa3d070066c4ba4861a125e2a9ef5b778bf7df5f2eaa7af65d0ebb5a14",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25034.json",
+      "metadata_sha256": "c221ea817555db85301997951a7b55dd6c13189d83cd1e25f1164ba2aa93fce2"
+    },
+    "B25070": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b25070.dat",
+      "sha256": "a9e7afde4e71b7259a2e39a0e951d5d5a617616caaf3c3b98f5c503a0d813ecc",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25070.json",
+      "metadata_sha256": "4aa32c6a2660da9e647f59264aaa72d3a3cb45362334dc845e18f22c66ea70e6"
+    },
+    "B25077": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b25077.dat",
+      "sha256": "302d57367033bd13b824c8d658cd3ef98819adb366d9ddd4c3861a9707eb734c",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B25077.json",
+      "metadata_sha256": "bcf270f93102df113f98ccccf140bfdbcae42bfbac987a3437d7f71dd726664a"
+    },
+    "B08201": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b08201.dat",
+      "sha256": "71e502d0d2b456cb49af97cf9ff2d43fcbd9a7f9c2ee737fdb41721f9ad87a8b",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B08201.json",
+      "metadata_sha256": "3b0ac6bce4fda5b8dfac538d45c87c9c142ad2980d927b080c01d952d158c48c"
+    },
+    "B28001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b28001.dat",
+      "sha256": "57ab365615bfecc103ea8c178fe9486166f150b12f0ea01948e5310069d069c9",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B28001.json",
+      "metadata_sha256": "4943a782b9dec5b36d5a61ffb5030eb11cbfa6ef3218da31ac1626aed346c32a"
+    },
+    "B28002": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b28002.dat",
+      "sha256": "53f11bf8458fd93e513d1a95e9097bc70e9fb3c98eb9f3ff8ef0002d333b1222",
+      "source_rows": 543541,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B28002.json",
+      "metadata_sha256": "674e5005b681dd5d8f64050ce303dfa647f19247bdbe4c45b881c48529d8ebb5"
+    },
+    "B18101": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b18101.dat",
+      "sha256": "8bceadab71a7dffa983657ee1dc678300b3ee5303ea44b7995742d3ad67d765f",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B18101.json",
+      "metadata_sha256": "5d4b814964f3a834b4cf3fd11c85efd4df26f91c1d2924c9e2fcd915b5bfd410"
+    },
+    "B27001": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b27001.dat",
+      "sha256": "1a232fddefc84251552acdddbc2770c9198d0f8bc44f51531a19b4e292558161",
+      "source_rows": 299147,
+      "county_tract_rows": 244,
+      "processed_geographies": 243,
+      "metadata_url": "https://api.census.gov/data/2023/acs/acs5/groups/B27001.json",
+      "metadata_sha256": "0948eec9736c25570cf3d7f4ec874a4f6a06e155623d738afc7383364f66e82d"
+    }
+  },
+  "indicators": {
+    "B02001_001E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_001E",
+      "moe_field": "B02001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 1,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B02001_002E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total: › White alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_002E",
+      "moe_field": "B02001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B02001_003E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total: › Black or African American alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_003E",
+      "moe_field": "B02001_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B02001_004E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total: › American Indian and Alaska Native alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_004E",
+      "moe_field": "B02001_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B02001_005E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total: › Asian alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_005E",
+      "moe_field": "B02001_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B02001_006E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total: › Native Hawaiian and Other Pacific Islander alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_006E",
+      "moe_field": "B02001_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B02001_007E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total: › Some Other Race alone",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_007E",
+      "moe_field": "B02001_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B02001_008E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total: › Two or More Races:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_008E",
+      "moe_field": "B02001_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B02001_009E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total: › Two or More Races: › Two races including Some Other Race",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_009E",
+      "moe_field": "B02001_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B02001_010E": {
+      "table": "B02001",
+      "category": "Race & Ethnicity",
+      "description": "Race",
+      "label": "Total: › Two or More Races: › Two races excluding Some Other Race, and three or more races",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B02001_010E",
+      "moe_field": "B02001_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B02015_001E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total:",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_001E",
+      "moe_field": "B02015_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B02015_002E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › East Asian: › Chinese, except Taiwanese",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_002E",
+      "moe_field": "B02015_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_003E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › East Asian: › Hmong",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_003E",
+      "moe_field": "B02015_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_004E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › East Asian: › Japanese",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_004E",
+      "moe_field": "B02015_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_005E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › East Asian: › Korean",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_005E",
+      "moe_field": "B02015_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_006E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › East Asian: › Mongolian",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_006E",
+      "moe_field": "B02015_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_007E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › East Asian: › Okinawan",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_007E",
+      "moe_field": "B02015_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_008E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › East Asian: › Taiwanese",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_008E",
+      "moe_field": "B02015_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_009E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › East Asian: › Other East Asian",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_009E",
+      "moe_field": "B02015_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_010E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Burmese",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_010E",
+      "moe_field": "B02015_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_011E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Cambodian",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_011E",
+      "moe_field": "B02015_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_012E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Filipino",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_012E",
+      "moe_field": "B02015_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_013E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Indonesian",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_013E",
+      "moe_field": "B02015_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_014E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Laotian",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_014E",
+      "moe_field": "B02015_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_015E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Malaysian",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_015E",
+      "moe_field": "B02015_015M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_016E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Mien",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_016E",
+      "moe_field": "B02015_016M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_017E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Singaporean",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_017E",
+      "moe_field": "B02015_017M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_018E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Thai",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_018E",
+      "moe_field": "B02015_018M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_019E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Vietnamese",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_019E",
+      "moe_field": "B02015_019M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_020E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › Southeast Asian: › Other Southeast Asian",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_020E",
+      "moe_field": "B02015_020M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_021E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › South Asian: › Asian Indian",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_021E",
+      "moe_field": "B02015_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_022E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › South Asian: › Bangladeshi",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_022E",
+      "moe_field": "B02015_022M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_023E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › South Asian: › Bhutanese",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_023E",
+      "moe_field": "B02015_023M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_024E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › South Asian: › Nepalese",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_024E",
+      "moe_field": "B02015_024M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B02015_025E": {
+      "table": "B02015",
+      "category": "Race & Ethnicity",
+      "description": "Asian Alone by Selected Groups",
+      "label": "Total: › South Asian: › Pakistani",
+      "universe": "Total Asian alone population",
+      "unit": "people",
+      "value_field": "B02015_025E",
+      "moe_field": "B02015_025M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B02015_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B03001_001E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_001E",
+      "moe_field": "B03001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 1,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B03001_002E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Not Hispanic or Latino",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_002E",
+      "moe_field": "B03001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 1,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_003E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_003E",
+      "moe_field": "B03001_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 1,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_004E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Mexican",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_004E",
+      "moe_field": "B03001_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_005E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Puerto Rican",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_005E",
+      "moe_field": "B03001_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_006E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Cuban",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_006E",
+      "moe_field": "B03001_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_007E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Dominican (Dominican Republic)",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_007E",
+      "moe_field": "B03001_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_008E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Central American:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_008E",
+      "moe_field": "B03001_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_009E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Central American: › Costa Rican",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_009E",
+      "moe_field": "B03001_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_010E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Central American: › Guatemalan",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_010E",
+      "moe_field": "B03001_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_011E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Central American: › Honduran",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_011E",
+      "moe_field": "B03001_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_012E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Central American: › Nicaraguan",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_012E",
+      "moe_field": "B03001_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_013E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Central American: › Panamanian",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_013E",
+      "moe_field": "B03001_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_014E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Central American: › Salvadoran",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_014E",
+      "moe_field": "B03001_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_015E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Central American: › Other Central American",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_015E",
+      "moe_field": "B03001_015M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_016E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_016E",
+      "moe_field": "B03001_016M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_017E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Argentinean",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_017E",
+      "moe_field": "B03001_017M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_018E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Bolivian",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_018E",
+      "moe_field": "B03001_018M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_019E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Chilean",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_019E",
+      "moe_field": "B03001_019M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_020E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Colombian",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_020E",
+      "moe_field": "B03001_020M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_021E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Ecuadorian",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_021E",
+      "moe_field": "B03001_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_022E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Paraguayan",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_022E",
+      "moe_field": "B03001_022M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_023E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Peruvian",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_023E",
+      "moe_field": "B03001_023M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_024E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Uruguayan",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_024E",
+      "moe_field": "B03001_024M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_025E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Venezuelan",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_025E",
+      "moe_field": "B03001_025M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_026E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › South American: › Other South American",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_026E",
+      "moe_field": "B03001_026M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_027E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Other Hispanic or Latino:",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_027E",
+      "moe_field": "B03001_027M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B03001_028E": {
+      "table": "B03001",
+      "category": "Race & Ethnicity",
+      "description": "Hispanic or Latino Origin by Specific Origin",
+      "label": "Total: › Hispanic or Latino: › Other Hispanic or Latino: › Spaniard",
+      "universe": "Total population",
+      "unit": "people",
+      "value_field": "B03001_028E",
+      "moe_field": "B03001_028M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B03001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_001E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total:",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_001E",
+      "moe_field": "B05006_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B05006_002E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe:",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_002E",
+      "moe_field": "B05006_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_003E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe:",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_003E",
+      "moe_field": "B05006_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_004E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe: › Denmark",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_004E",
+      "moe_field": "B05006_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_005E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe: › Ireland",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_005E",
+      "moe_field": "B05006_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_006E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe: › Norway",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_006E",
+      "moe_field": "B05006_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_007E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe: › Sweden",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_007E",
+      "moe_field": "B05006_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_008E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe: › United Kingdom (inc. Crown Dependencies):",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_008E",
+      "moe_field": "B05006_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_009E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe: › United Kingdom (inc. Crown Dependencies): › United Kingdom, excluding England and Scotland",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_009E",
+      "moe_field": "B05006_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_010E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe: › United Kingdom (inc. Crown Dependencies): › England",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_010E",
+      "moe_field": "B05006_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_011E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe: › United Kingdom (inc. Crown Dependencies): › Scotland",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_011E",
+      "moe_field": "B05006_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_012E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Northern Europe: › Other Northern Europe",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_012E",
+      "moe_field": "B05006_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_013E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Western Europe:",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_013E",
+      "moe_field": "B05006_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_014E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Western Europe: › Austria",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_014E",
+      "moe_field": "B05006_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_015E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Western Europe: › Belgium",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_015E",
+      "moe_field": "B05006_015M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_016E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Western Europe: › France",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_016E",
+      "moe_field": "B05006_016M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_017E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Western Europe: › Germany",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_017E",
+      "moe_field": "B05006_017M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_018E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Western Europe: › Netherlands",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_018E",
+      "moe_field": "B05006_018M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_019E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Western Europe: › Switzerland",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_019E",
+      "moe_field": "B05006_019M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_020E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Western Europe: › Other Western Europe",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_020E",
+      "moe_field": "B05006_020M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_021E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Southern Europe:",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_021E",
+      "moe_field": "B05006_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_022E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Southern Europe: › Greece",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_022E",
+      "moe_field": "B05006_022M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_023E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Southern Europe: › Italy",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_023E",
+      "moe_field": "B05006_023M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_024E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Southern Europe: › Portugal",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_024E",
+      "moe_field": "B05006_024M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_025E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Southern Europe: › Portugal › Azores Islands",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_025E",
+      "moe_field": "B05006_025M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05006_026E": {
+      "table": "B05006",
+      "category": "Nativity",
+      "description": "Place of Birth for the Foreign-Born Population in the United States",
+      "label": "Total: › Europe: › Southern Europe: › Spain",
+      "universe": "Foreign-born population excluding population born at sea",
+      "unit": "people",
+      "value_field": "B05006_026E",
+      "moe_field": "B05006_026M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05006_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_001E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total:",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_001E",
+      "moe_field": "B05007_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B05007_002E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered 2010 or later:",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_002E",
+      "moe_field": "B05007_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_003E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered 2010 or later: › Naturalized U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_003E",
+      "moe_field": "B05007_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_004E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered 2010 or later: › Not a U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_004E",
+      "moe_field": "B05007_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_005E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered 2000 to 2009:",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_005E",
+      "moe_field": "B05007_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_006E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered 2000 to 2009: › Naturalized U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_006E",
+      "moe_field": "B05007_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_007E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered 2000 to 2009: › Not a U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_007E",
+      "moe_field": "B05007_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_008E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered 1990 to 1999:",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_008E",
+      "moe_field": "B05007_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_009E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered 1990 to 1999: › Naturalized U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_009E",
+      "moe_field": "B05007_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_010E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered 1990 to 1999: › Not a U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_010E",
+      "moe_field": "B05007_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_011E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered before 1990:",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_011E",
+      "moe_field": "B05007_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_012E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered before 1990: › Naturalized U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_012E",
+      "moe_field": "B05007_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_013E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Entered before 1990: › Not a U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_013E",
+      "moe_field": "B05007_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_014E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Europe:",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_014E",
+      "moe_field": "B05007_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_015E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Europe: › Entered 2010 or later:",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_015E",
+      "moe_field": "B05007_015M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_016E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Europe: › Entered 2010 or later: › Naturalized U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_016E",
+      "moe_field": "B05007_016M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_017E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Europe: › Entered 2010 or later: › Not a U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_017E",
+      "moe_field": "B05007_017M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_018E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Europe: › Entered 2000 to 2009:",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_018E",
+      "moe_field": "B05007_018M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_019E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Europe: › Entered 2000 to 2009: › Naturalized U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_019E",
+      "moe_field": "B05007_019M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_020E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Europe: › Entered 2000 to 2009: › Not a U.S. citizen",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_020E",
+      "moe_field": "B05007_020M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B05007_021E": {
+      "table": "B05007",
+      "category": "Nativity",
+      "description": "Place of Birth by Year of Entry by Citizenship Status for the Foreign-Born Population",
+      "label": "Total: › Europe: › Entered 1990 to 1999:",
+      "universe": "Foreign-born population",
+      "unit": "people",
+      "value_field": "B05007_021E",
+      "moe_field": "B05007_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B05007_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B16002_001E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_001E",
+      "moe_field": "B16002_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B16002_002E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › English only",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_002E",
+      "moe_field": "B16002_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_003E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › Spanish:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_003E",
+      "moe_field": "B16002_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_004E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › Spanish: › Limited English speaking household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_004E",
+      "moe_field": "B16002_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_005E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › Spanish: › Not a limited English speaking household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_005E",
+      "moe_field": "B16002_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_006E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › French, Haitian, or Cajun:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_006E",
+      "moe_field": "B16002_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_007E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › French, Haitian, or Cajun: › Limited English speaking household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_007E",
+      "moe_field": "B16002_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_008E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › French, Haitian, or Cajun: › Not a limited English speaking household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_008E",
+      "moe_field": "B16002_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_009E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › German or other West Germanic languages:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_009E",
+      "moe_field": "B16002_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_010E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › German or other West Germanic languages: › Limited English speaking household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_010E",
+      "moe_field": "B16002_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_011E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › German or other West Germanic languages: › Not a limited English speaking household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_011E",
+      "moe_field": "B16002_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_012E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › Russian, Polish, or other Slavic languages:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_012E",
+      "moe_field": "B16002_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B16002_013E": {
+      "table": "B16002",
+      "category": "Language",
+      "description": "Detailed Household Language by Household Limited English Speaking Status",
+      "label": "Total: › Russian, Polish, or other Slavic languages: › Limited English speaking household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B16002_013E",
+      "moe_field": "B16002_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B16002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B01002_001E": {
+      "table": "B01002",
+      "category": "Population",
+      "description": "Median Age by Sex",
+      "label": "Median age -- › Total:",
+      "universe": "Total population",
+      "unit": "years (median)",
+      "value_field": "B01002_001E",
+      "moe_field": "B01002_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 1,
+        "moes": 1,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B01002_002E": {
+      "table": "B01002",
+      "category": "Population",
+      "description": "Median Age by Sex",
+      "label": "Median age -- › Male",
+      "universe": "Total population",
+      "unit": "years (median)",
+      "value_field": "B01002_002E",
+      "moe_field": "B01002_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 1,
+        "moes": 1,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B01002_003E": {
+      "table": "B01002",
+      "category": "Population",
+      "description": "Median Age by Sex",
+      "label": "Median age -- › Female",
+      "universe": "Total population",
+      "unit": "years (median)",
+      "value_field": "B01002_003E",
+      "moe_field": "B01002_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 2,
+        "moes": 2,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B11001_001E": {
+      "table": "B11001",
+      "category": "Population",
+      "description": "Household Type (Including Living Alone)",
+      "label": "Total:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11001_001E",
+      "moe_field": "B11001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B11001_002E": {
+      "table": "B11001",
+      "category": "Population",
+      "description": "Household Type (Including Living Alone)",
+      "label": "Total: › Family households:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11001_002E",
+      "moe_field": "B11001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11001_003E": {
+      "table": "B11001",
+      "category": "Population",
+      "description": "Household Type (Including Living Alone)",
+      "label": "Total: › Family households: › Married-couple family",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11001_003E",
+      "moe_field": "B11001_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11001_004E": {
+      "table": "B11001",
+      "category": "Population",
+      "description": "Household Type (Including Living Alone)",
+      "label": "Total: › Family households: › Other family:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11001_004E",
+      "moe_field": "B11001_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11001_005E": {
+      "table": "B11001",
+      "category": "Population",
+      "description": "Household Type (Including Living Alone)",
+      "label": "Total: › Family households: › Other family: › Male householder, no spouse present",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11001_005E",
+      "moe_field": "B11001_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11001_006E": {
+      "table": "B11001",
+      "category": "Population",
+      "description": "Household Type (Including Living Alone)",
+      "label": "Total: › Family households: › Other family: › Female householder, no spouse present",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11001_006E",
+      "moe_field": "B11001_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11001_007E": {
+      "table": "B11001",
+      "category": "Population",
+      "description": "Household Type (Including Living Alone)",
+      "label": "Total: › Nonfamily households:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11001_007E",
+      "moe_field": "B11001_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11001_008E": {
+      "table": "B11001",
+      "category": "Population",
+      "description": "Household Type (Including Living Alone)",
+      "label": "Total: › Nonfamily households: › Householder living alone",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11001_008E",
+      "moe_field": "B11001_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11001_009E": {
+      "table": "B11001",
+      "category": "Population",
+      "description": "Household Type (Including Living Alone)",
+      "label": "Total: › Nonfamily households: › Householder not living alone",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11001_009E",
+      "moe_field": "B11001_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_001E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_001E",
+      "moe_field": "B11016_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B11016_002E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Family households:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_002E",
+      "moe_field": "B11016_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_003E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Family households: › 2-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_003E",
+      "moe_field": "B11016_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_004E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Family households: › 3-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_004E",
+      "moe_field": "B11016_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_005E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Family households: › 4-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_005E",
+      "moe_field": "B11016_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_006E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Family households: › 5-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_006E",
+      "moe_field": "B11016_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_007E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Family households: › 6-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_007E",
+      "moe_field": "B11016_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_008E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Family households: › 7-or-more person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_008E",
+      "moe_field": "B11016_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_009E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Nonfamily households:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_009E",
+      "moe_field": "B11016_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_010E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Nonfamily households: › 1-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_010E",
+      "moe_field": "B11016_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_011E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Nonfamily households: › 2-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_011E",
+      "moe_field": "B11016_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_012E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Nonfamily households: › 3-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_012E",
+      "moe_field": "B11016_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_013E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Nonfamily households: › 4-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_013E",
+      "moe_field": "B11016_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_014E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Nonfamily households: › 5-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_014E",
+      "moe_field": "B11016_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_015E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Nonfamily households: › 6-person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_015E",
+      "moe_field": "B11016_015M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B11016_016E": {
+      "table": "B11016",
+      "category": "Population",
+      "description": "Household Type by Household Size",
+      "label": "Total: › Nonfamily households: › 7-or-more person household",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B11016_016E",
+      "moe_field": "B11016_016M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B11016_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_001E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_001E",
+      "moe_field": "B19001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B19001_002E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › Less than $10,000",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_002E",
+      "moe_field": "B19001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_003E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $10,000 to $14,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_003E",
+      "moe_field": "B19001_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_004E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $15,000 to $19,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_004E",
+      "moe_field": "B19001_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_005E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $20,000 to $24,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_005E",
+      "moe_field": "B19001_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_006E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $25,000 to $29,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_006E",
+      "moe_field": "B19001_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_007E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $30,000 to $34,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_007E",
+      "moe_field": "B19001_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_008E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $35,000 to $39,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_008E",
+      "moe_field": "B19001_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_009E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $40,000 to $44,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_009E",
+      "moe_field": "B19001_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_010E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $45,000 to $49,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_010E",
+      "moe_field": "B19001_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_011E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $50,000 to $59,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_011E",
+      "moe_field": "B19001_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_012E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $60,000 to $74,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_012E",
+      "moe_field": "B19001_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_013E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $75,000 to $99,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_013E",
+      "moe_field": "B19001_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_014E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $100,000 to $124,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_014E",
+      "moe_field": "B19001_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_015E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $125,000 to $149,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_015E",
+      "moe_field": "B19001_015M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_016E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $150,000 to $199,999",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_016E",
+      "moe_field": "B19001_016M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19001_017E": {
+      "table": "B19001",
+      "category": "Income & Poverty",
+      "description": "Household Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Total: › $200,000 or more",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B19001_017E",
+      "moe_field": "B19001_017M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B19001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B19301_001E": {
+      "table": "B19301",
+      "category": "Income & Poverty",
+      "description": "Per Capita Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)",
+      "label": "Per capita income in the past 12 months (in 2023 inflation-adjusted dollars)",
+      "universe": "Total population",
+      "unit": "2023 inflation-adjusted USD per capita",
+      "value_field": "B19301_001E",
+      "moe_field": "B19301_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 1,
+        "moes": 1,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B23025_001E": {
+      "table": "B23025",
+      "category": "Employment",
+      "description": "Employment Status for the Population 16 Years and Over",
+      "label": "Total:",
+      "universe": "Population 16 years and over",
+      "unit": "people",
+      "value_field": "B23025_001E",
+      "moe_field": "B23025_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B23025_002E": {
+      "table": "B23025",
+      "category": "Employment",
+      "description": "Employment Status for the Population 16 Years and Over",
+      "label": "Total: › In labor force:",
+      "universe": "Population 16 years and over",
+      "unit": "people",
+      "value_field": "B23025_002E",
+      "moe_field": "B23025_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B23025_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B23025_003E": {
+      "table": "B23025",
+      "category": "Employment",
+      "description": "Employment Status for the Population 16 Years and Over",
+      "label": "Total: › In labor force: › Civilian labor force:",
+      "universe": "Population 16 years and over",
+      "unit": "people",
+      "value_field": "B23025_003E",
+      "moe_field": "B23025_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B23025_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B23025_004E": {
+      "table": "B23025",
+      "category": "Employment",
+      "description": "Employment Status for the Population 16 Years and Over",
+      "label": "Total: › In labor force: › Civilian labor force: › Employed",
+      "universe": "Population 16 years and over",
+      "unit": "people",
+      "value_field": "B23025_004E",
+      "moe_field": "B23025_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B23025_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B23025_005E": {
+      "table": "B23025",
+      "category": "Employment",
+      "description": "Employment Status for the Population 16 Years and Over",
+      "label": "Total: › In labor force: › Civilian labor force: › Unemployed",
+      "universe": "Population 16 years and over",
+      "unit": "people",
+      "value_field": "B23025_005E",
+      "moe_field": "B23025_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B23025_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B23025_006E": {
+      "table": "B23025",
+      "category": "Employment",
+      "description": "Employment Status for the Population 16 Years and Over",
+      "label": "Total: › In labor force: › Armed Forces",
+      "universe": "Population 16 years and over",
+      "unit": "people",
+      "value_field": "B23025_006E",
+      "moe_field": "B23025_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B23025_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B23025_007E": {
+      "table": "B23025",
+      "category": "Employment",
+      "description": "Employment Status for the Population 16 Years and Over",
+      "label": "Total: › Not in labor force",
+      "universe": "Population 16 years and over",
+      "unit": "people",
+      "value_field": "B23025_007E",
+      "moe_field": "B23025_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B23025_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "C24010_001E": {
+      "table": "C24010",
+      "category": "Employment",
+      "description": "Sex by Occupation for the Civilian Employed Population 16 Years and Over",
+      "label": "Total:",
+      "universe": "Civilian employed population 16 years and over",
+      "unit": "people",
+      "value_field": "C24010_001E",
+      "moe_field": "C24010_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "C24010_002E": {
+      "table": "C24010",
+      "category": "Employment",
+      "description": "Sex by Occupation for the Civilian Employed Population 16 Years and Over",
+      "label": "Total: › Male:",
+      "universe": "Civilian employed population 16 years and over",
+      "unit": "people",
+      "value_field": "C24010_002E",
+      "moe_field": "C24010_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C24010_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "C24010_003E": {
+      "table": "C24010",
+      "category": "Employment",
+      "description": "Sex by Occupation for the Civilian Employed Population 16 Years and Over",
+      "label": "Total: › Male: › Management, business, science, and arts occupations:",
+      "universe": "Civilian employed population 16 years and over",
+      "unit": "people",
+      "value_field": "C24010_003E",
+      "moe_field": "C24010_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C24010_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "C24010_010E": {
+      "table": "C24010",
+      "category": "Employment",
+      "description": "Sex by Occupation for the Civilian Employed Population 16 Years and Over",
+      "label": "Total: › Male: › Management, business, science, and arts occupations: › Computer, engineering, and science occupations: › Life, physical, and social science occupations",
+      "universe": "Civilian employed population 16 years and over",
+      "unit": "people",
+      "value_field": "C24010_010E",
+      "moe_field": "C24010_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C24010_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "C24010_014E": {
+      "table": "C24010",
+      "category": "Employment",
+      "description": "Sex by Occupation for the Civilian Employed Population 16 Years and Over",
+      "label": "Total: › Male: › Management, business, science, and arts occupations: › Education, legal, community service, arts, and media occupations: › Educational instruction, and library occupations",
+      "universe": "Civilian employed population 16 years and over",
+      "unit": "people",
+      "value_field": "C24010_014E",
+      "moe_field": "C24010_014M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C24010_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "C24010_022E": {
+      "table": "C24010",
+      "category": "Employment",
+      "description": "Sex by Occupation for the Civilian Employed Population 16 Years and Over",
+      "label": "Total: › Male: › Service occupations: › Protective service occupations: › Firefighting and prevention, and other protective service workers including supervisors",
+      "universe": "Civilian employed population 16 years and over",
+      "unit": "people",
+      "value_field": "C24010_022E",
+      "moe_field": "C24010_022M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "C24010_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B14001_001E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total:",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_001E",
+      "moe_field": "B14001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B14001_002E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total: › Enrolled in school:",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_002E",
+      "moe_field": "B14001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B14001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B14001_003E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total: › Enrolled in school: › Enrolled in nursery school, preschool",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_003E",
+      "moe_field": "B14001_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B14001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B14001_004E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total: › Enrolled in school: › Enrolled in kindergarten",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_004E",
+      "moe_field": "B14001_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B14001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B14001_005E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total: › Enrolled in school: › Enrolled in grade 1 to grade 4",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_005E",
+      "moe_field": "B14001_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B14001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B14001_006E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total: › Enrolled in school: › Enrolled in grade 5 to grade 8",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_006E",
+      "moe_field": "B14001_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B14001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B14001_007E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total: › Enrolled in school: › Enrolled in grade 9 to grade 12",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_007E",
+      "moe_field": "B14001_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B14001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B14001_008E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total: › Enrolled in school: › Enrolled in college, undergraduate years",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_008E",
+      "moe_field": "B14001_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B14001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B14001_009E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total: › Enrolled in school: › Graduate or professional school",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_009E",
+      "moe_field": "B14001_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B14001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B14001_010E": {
+      "table": "B14001",
+      "category": "Education",
+      "description": "School Enrollment by Level of School for the Population 3 Years and Over",
+      "label": "Total: › Not enrolled in school",
+      "universe": "Population 3 years and over",
+      "unit": "people",
+      "value_field": "B14001_010E",
+      "moe_field": "B14001_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B14001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 1,
+        "zero_denominators": 1
+      }
+    },
+    "B25001_001E": {
+      "table": "B25001",
+      "category": "Housing",
+      "description": "Housing Units",
+      "label": "Total",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25001_001E",
+      "moe_field": "B25001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B25002_001E": {
+      "table": "B25002",
+      "category": "Housing",
+      "description": "Occupancy Status",
+      "label": "Total:",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25002_001E",
+      "moe_field": "B25002_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B25002_002E": {
+      "table": "B25002",
+      "category": "Housing",
+      "description": "Occupancy Status",
+      "label": "Total: › Occupied",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25002_002E",
+      "moe_field": "B25002_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25002_003E": {
+      "table": "B25002",
+      "category": "Housing",
+      "description": "Occupancy Status",
+      "label": "Total: › Vacant",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25002_003E",
+      "moe_field": "B25002_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_001E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total:",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_001E",
+      "moe_field": "B25014_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B25014_002E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Owner occupied:",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_002E",
+      "moe_field": "B25014_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_003E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Owner occupied: › 0.50 or less occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_003E",
+      "moe_field": "B25014_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_004E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Owner occupied: › 0.51 to 1.00 occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_004E",
+      "moe_field": "B25014_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_005E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Owner occupied: › 1.01 to 1.50 occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_005E",
+      "moe_field": "B25014_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_006E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Owner occupied: › 1.51 to 2.00 occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_006E",
+      "moe_field": "B25014_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_007E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Owner occupied: › 2.01 or more occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_007E",
+      "moe_field": "B25014_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_008E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Renter occupied:",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_008E",
+      "moe_field": "B25014_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_009E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Renter occupied: › 0.50 or less occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_009E",
+      "moe_field": "B25014_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_010E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Renter occupied: › 0.51 to 1.00 occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_010E",
+      "moe_field": "B25014_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_011E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Renter occupied: › 1.01 to 1.50 occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_011E",
+      "moe_field": "B25014_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_012E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Renter occupied: › 1.51 to 2.00 occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_012E",
+      "moe_field": "B25014_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25014_013E": {
+      "table": "B25014",
+      "category": "Housing",
+      "description": "Tenure by Occupants per Room",
+      "label": "Total: › Renter occupied: › 2.01 or more occupants per room",
+      "universe": "Occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25014_013E",
+      "moe_field": "B25014_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25014_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_001E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total:",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_001E",
+      "moe_field": "B25034_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B25034_002E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 2020 or later",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_002E",
+      "moe_field": "B25034_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_003E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 2010 to 2019",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_003E",
+      "moe_field": "B25034_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_004E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 2000 to 2009",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_004E",
+      "moe_field": "B25034_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_005E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 1990 to 1999",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_005E",
+      "moe_field": "B25034_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_006E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 1980 to 1989",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_006E",
+      "moe_field": "B25034_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_007E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 1970 to 1979",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_007E",
+      "moe_field": "B25034_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_008E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 1960 to 1969",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_008E",
+      "moe_field": "B25034_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_009E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 1950 to 1959",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_009E",
+      "moe_field": "B25034_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_010E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 1940 to 1949",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_010E",
+      "moe_field": "B25034_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25034_011E": {
+      "table": "B25034",
+      "category": "Housing",
+      "description": "Year Structure Built",
+      "label": "Total: › Built 1939 or earlier",
+      "universe": "Housing units",
+      "unit": "housing units",
+      "value_field": "B25034_011E",
+      "moe_field": "B25034_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25034_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_001E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total:",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_001E",
+      "moe_field": "B25070_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B25070_002E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › Less than 10.0 percent",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_002E",
+      "moe_field": "B25070_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_003E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › 10.0 to 14.9 percent",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_003E",
+      "moe_field": "B25070_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_004E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › 15.0 to 19.9 percent",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_004E",
+      "moe_field": "B25070_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_005E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › 20.0 to 24.9 percent",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_005E",
+      "moe_field": "B25070_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_006E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › 25.0 to 29.9 percent",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_006E",
+      "moe_field": "B25070_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_007E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › 30.0 to 34.9 percent",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_007E",
+      "moe_field": "B25070_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_008E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › 35.0 to 39.9 percent",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_008E",
+      "moe_field": "B25070_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_009E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › 40.0 to 49.9 percent",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_009E",
+      "moe_field": "B25070_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_010E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › 50.0 percent or more",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_010E",
+      "moe_field": "B25070_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25070_011E": {
+      "table": "B25070",
+      "category": "Housing",
+      "description": "Gross Rent as a Percentage of Household Income in the Past 12 Months",
+      "label": "Total: › Not computed",
+      "universe": "Renter-occupied housing units",
+      "unit": "housing units",
+      "value_field": "B25070_011E",
+      "moe_field": "B25070_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B25070_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B25077_001E": {
+      "table": "B25077",
+      "category": "Housing",
+      "description": "Median Value (Dollars)",
+      "label": "Median value (dollars)",
+      "universe": "Owner-occupied housing units",
+      "unit": "USD (median value)",
+      "value_field": "B25077_001E",
+      "moe_field": "B25077_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 50,
+        "moes": 50,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B08201_001E": {
+      "table": "B08201",
+      "category": "Commuting",
+      "description": "Household Size by Vehicles Available",
+      "label": "Total:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B08201_001E",
+      "moe_field": "B08201_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B08201_002E": {
+      "table": "B08201",
+      "category": "Commuting",
+      "description": "Household Size by Vehicles Available",
+      "label": "Total: › No vehicle available",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B08201_002E",
+      "moe_field": "B08201_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08201_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08201_003E": {
+      "table": "B08201",
+      "category": "Commuting",
+      "description": "Household Size by Vehicles Available",
+      "label": "Total: › 1 vehicle available",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B08201_003E",
+      "moe_field": "B08201_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08201_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08201_004E": {
+      "table": "B08201",
+      "category": "Commuting",
+      "description": "Household Size by Vehicles Available",
+      "label": "Total: › 2 vehicles available",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B08201_004E",
+      "moe_field": "B08201_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08201_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08201_005E": {
+      "table": "B08201",
+      "category": "Commuting",
+      "description": "Household Size by Vehicles Available",
+      "label": "Total: › 3 vehicles available",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B08201_005E",
+      "moe_field": "B08201_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08201_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B08201_006E": {
+      "table": "B08201",
+      "category": "Commuting",
+      "description": "Household Size by Vehicles Available",
+      "label": "Total: › 4 or more vehicles available",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B08201_006E",
+      "moe_field": "B08201_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B08201_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_001E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_001E",
+      "moe_field": "B28001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B28001_002E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › Has one or more types of computing devices:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_002E",
+      "moe_field": "B28001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_003E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › Has one or more types of computing devices: › Desktop or laptop",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_003E",
+      "moe_field": "B28001_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_004E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › Has one or more types of computing devices: › Desktop or laptop › Desktop or laptop with no other type of computing device",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_004E",
+      "moe_field": "B28001_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_005E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › Has one or more types of computing devices: › Smartphone",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_005E",
+      "moe_field": "B28001_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_006E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › Has one or more types of computing devices: › Smartphone › Smartphone with no other type of computing device",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_006E",
+      "moe_field": "B28001_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_007E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › Has one or more types of computing devices: › Tablet or other portable wireless computer",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_007E",
+      "moe_field": "B28001_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_008E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › Has one or more types of computing devices: › Tablet or other portable wireless computer › Tablet or other portable wireless computer with no other type of computing device",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_008E",
+      "moe_field": "B28001_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_009E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › Has one or more types of computing devices: › Other computer",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_009E",
+      "moe_field": "B28001_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_010E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › Has one or more types of computing devices: › Other computer › Other computer with no other type of computing device",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_010E",
+      "moe_field": "B28001_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28001_011E": {
+      "table": "B28001",
+      "category": "Digital Access",
+      "description": "Types of Computers in Household",
+      "label": "Total: › No Computer",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28001_011E",
+      "moe_field": "B28001_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_001E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total:",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_001E",
+      "moe_field": "B28002_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B28002_002E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_002E",
+      "moe_field": "B28002_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_003E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription › Dial-up with no other type of Internet subscription",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_003E",
+      "moe_field": "B28002_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_004E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription › Broadband of any type",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_004E",
+      "moe_field": "B28002_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_005E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription › Cellular data plan",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_005E",
+      "moe_field": "B28002_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_006E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription › Cellular data plan › Cellular data plan with no other type of Internet subscription",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_006E",
+      "moe_field": "B28002_006M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_007E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription › Broadband such as cable, fiber optic or DSL",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_007E",
+      "moe_field": "B28002_007M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_008E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription › Broadband such as cable, fiber optic or DSL › Broadband such as cable, fiber optic or DSL with no other type of Internet subscription",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_008E",
+      "moe_field": "B28002_008M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_009E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription › Satellite Internet service",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_009E",
+      "moe_field": "B28002_009M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_010E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription › Satellite Internet service › Satellite Internet service with no other type of Internet subscription",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_010E",
+      "moe_field": "B28002_010M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_011E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › With an Internet subscription › Other service with no other type of Internet subscription",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_011E",
+      "moe_field": "B28002_011M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_012E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › Internet access without a subscription",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_012E",
+      "moe_field": "B28002_012M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B28002_013E": {
+      "table": "B28002",
+      "category": "Digital Access",
+      "description": "Presence and Types of Internet Subscriptions in Household",
+      "label": "Total: › No Internet access",
+      "universe": "Households",
+      "unit": "households",
+      "value_field": "B28002_013E",
+      "moe_field": "B28002_013M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B28002_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B18101_001E": {
+      "table": "B18101",
+      "category": "Health",
+      "description": "Sex by Age by Disability Status",
+      "label": "Total:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B18101_001E",
+      "moe_field": "B18101_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B18101_002E": {
+      "table": "B18101",
+      "category": "Health",
+      "description": "Sex by Age by Disability Status",
+      "label": "Total: › Male:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B18101_002E",
+      "moe_field": "B18101_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B18101_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B18101_003E": {
+      "table": "B18101",
+      "category": "Health",
+      "description": "Sex by Age by Disability Status",
+      "label": "Total: › Male: › Under 5 years:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B18101_003E",
+      "moe_field": "B18101_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B18101_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B18101_005E": {
+      "table": "B18101",
+      "category": "Health",
+      "description": "Sex by Age by Disability Status",
+      "label": "Total: › Male: › Under 5 years: › No disability",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B18101_005E",
+      "moe_field": "B18101_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B18101_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B18101_021E": {
+      "table": "B18101",
+      "category": "Health",
+      "description": "Sex by Age by Disability Status",
+      "label": "Total: › Female:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B18101_021E",
+      "moe_field": "B18101_021M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B18101_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B18101_022E": {
+      "table": "B18101",
+      "category": "Health",
+      "description": "Sex by Age by Disability Status",
+      "label": "Total: › Female: › Under 5 years:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B18101_022E",
+      "moe_field": "B18101_022M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B18101_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B18101_024E": {
+      "table": "B18101",
+      "category": "Health",
+      "description": "Sex by Age by Disability Status",
+      "label": "Total: › Female: › Under 5 years: › No disability",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B18101_024E",
+      "moe_field": "B18101_024M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B18101_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B27001_001E": {
+      "table": "B27001",
+      "category": "Health",
+      "description": "Health Insurance Coverage Status by Sex by Age",
+      "label": "Total:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B27001_001E",
+      "moe_field": "B27001_001M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": null,
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 0,
+        "zero_denominators": 0
+      }
+    },
+    "B27001_002E": {
+      "table": "B27001",
+      "category": "Health",
+      "description": "Health Insurance Coverage Status by Sex by Age",
+      "label": "Total: › Male:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B27001_002E",
+      "moe_field": "B27001_002M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B27001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B27001_003E": {
+      "table": "B27001",
+      "category": "Health",
+      "description": "Health Insurance Coverage Status by Sex by Age",
+      "label": "Total: › Male: › Under 6 years:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B27001_003E",
+      "moe_field": "B27001_003M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B27001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B27001_004E": {
+      "table": "B27001",
+      "category": "Health",
+      "description": "Health Insurance Coverage Status by Sex by Age",
+      "label": "Total: › Male: › Under 6 years: › With health insurance coverage",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B27001_004E",
+      "moe_field": "B27001_004M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B27001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B27001_005E": {
+      "table": "B27001",
+      "category": "Health",
+      "description": "Health Insurance Coverage Status by Sex by Age",
+      "label": "Total: › Male: › Under 6 years: › No health insurance coverage",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B27001_005E",
+      "moe_field": "B27001_005M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B27001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B27001_030E": {
+      "table": "B27001",
+      "category": "Health",
+      "description": "Health Insurance Coverage Status by Sex by Age",
+      "label": "Total: › Female:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B27001_030E",
+      "moe_field": "B27001_030M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B27001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    },
+    "B27001_031E": {
+      "table": "B27001",
+      "category": "Health",
+      "description": "Health Insurance Coverage Status by Sex by Age",
+      "label": "Total: › Female: › Under 6 years:",
+      "universe": "Civilian noninstitutionalized population",
+      "unit": "people",
+      "value_field": "B27001_031E",
+      "moe_field": "B27001_031M",
+      "geography": [
+        "tract",
+        "county"
+      ],
+      "status": "VERIFIED",
+      "denominator_field": "B27001_001E",
+      "missing": {
+        "estimates": 0,
+        "moes": 0,
+        "shares": 2,
+        "zero_denominators": 2
+      }
+    }
+  },
+  "retrieval_date": "2026-11-27",
+  "output_sha256": {
+    "acs_extended.csv": "27662e86ac6951f7248f07b910495cf5360ed405d888b5320350d4d71f5db910"
+  }
+}

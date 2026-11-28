@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" preserveAspectRatio="none">
+  <path fill="#ACD8E7" d="M0 0h1200v650H0z"/>
+  <path fill="#f0eee3" d="M0 0h416l53 92-54 84 136 112-37 130 126 101-57 131H0z"/>
+  <path fill="#DFE9D9" d="M983 0h217v650H995l65-136-117-123 74-120-105-144z"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".49" stroke-width="2" vector-effect="non-scaling-stroke">
+    <path id="contour" d="M-20 87Q350-28 659 74T1220 40"/>
+    <use href="#contour" y="72"/><use href="#contour" y="144"/><use href="#contour" y="216"/>
+    <use href="#contour" y="288"/><use href="#contour" y="360"/><use href="#contour" y="432"/>
+    <use href="#contour" y="504"/><use href="#contour" y="576"/><use href="#contour" y="-72"/>
+  </g>
+</svg>
