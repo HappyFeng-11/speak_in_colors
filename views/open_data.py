@@ -3,16 +3,19 @@ import streamlit as st
 
 from src.acs_release import MANIFEST as ACS_METADATA, OUTPUT as ACS_OUTPUT
 from src.analysis import ROOT, SNAPSHOT
-from src.backend import PACKAGES, PUBLIC_RELEASE, available, indicator_export, metadata, passport, read_table, research_package
+from src.backend import PACKAGES, PUBLIC_RELEASE, available, indicator_export, metadata, package_revision, passport, read_table, research_package
 from src.editorial import library_figure
 from src.layers import registry
 from src.indicator_access import map_state, resolve, selection
-from src.indicator_ui import details
+from src.indicator_ui import ambiguous_link, details
 from src.catalog import MODULES, entries
 from src.local_release import MANIFEST as LOCAL_METADATA
 from src.ui import dataset, mast
 
 mast("Open Data", "Data for discovery.", "Find the geography, definitions and source files behind the San Francisco Atlas.")
+if ambiguous_link():
+    st.page_link("views/open_data.py", label="Browse the full data library")
+    st.stop()
 linked = st.query_params.to_dict()
 if any(field in linked for field in ("dataset", "indicator", "theme", "period", "boundary", "release", "geoid")):
     theme = linked.get("theme")
@@ -76,9 +79,9 @@ else:
                 st.link_button(f"Official source · {row['dataset']}", url)
 
     st.subheader("Downloads")
-    if module == "People":
-        if not SNAPSHOT.exists():
-            st.markdown((ROOT / "docs/data.md").read_text())
+    if module == "People" and "baseline" not in publications:
+        st.warning("The baseline map snapshot is unavailable. Other verified releases are listed below.")
+    if module == "People" and "baseline" in publications:
         _, frame = dataset()
         a, b = st.columns(2)
         a.download_button("Download tract statistics · CSV", frame.to_csv(index=False), "sf-tract-statistics.csv", "text/csv")
@@ -98,10 +101,11 @@ else:
     if PUBLIC_RELEASE and module == "Environment":
         st.caption("CalEnviroScreen files are available from the official provider. This edition omits their tract values.")
         st.link_button("CalEnviroScreen 5.0 at California Open Data", "https://publish.data.ca.gov/dataset/calenviroscreen-5-0")
+    verified_files = {name for entry in publications.values() for name in (entry.filename, entry.manifest, *entry.files)}
     for label, path in downloads[module]:
         if PUBLIC_RELEASE and path.name == "sf_pollution.csv":
             continue
-        if path.exists():
+        if path.name in verified_files:
             st.container().download_button(label, path.read_bytes(), path.name,
                                "text/csv" if path.suffix == ".csv" else "application/json")
 
@@ -168,12 +172,14 @@ else:
         st.caption(f"{member.title} · {period or 'Periods vary by indicator; see source definitions'} · "
                    f"{member.filename.split('.')[-1].upper()}")
     st.caption("Each ZIP includes source manifests and passports. Read each dataset’s period and boundary version before joining.")
-    if st.session_state.get("prepared_package", (None,))[0] != package:
+    revision = package_revision(package)
+    if st.session_state.get("prepared_package", (None,))[0] != revision:
         st.session_state.pop("prepared_package", None)
     if st.button("Prepare research package"):
         try:
-            st.session_state.prepared_package = (package, research_package(package))
+            st.session_state.prepared_package = (revision, research_package(package))
         except (OSError, ValueError, KeyError):
+            st.session_state.pop("prepared_package", None)
             st.warning("This package is unavailable. Try an individual verified dataset.")
     if "prepared_package" in st.session_state:
         st.download_button("Download research ZIP", st.session_state.prepared_package[1],

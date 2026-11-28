@@ -8,7 +8,7 @@ import streamlit_folium
 from shapely.geometry import Point, shape
 
 from src.indicator_access import dataset_link, map_state, observation_period, resolve, selection as restore_selection
-from src.indicator_ui import details, share
+from src.indicator_ui import ambiguous_link, details, share
 from src.atlas_theme import SELECTION
 from src.comparison import county_share
 from src.acs_release import COUNTY
@@ -163,6 +163,9 @@ def comparison(frame, selected, selection):
 
 
 def render_atlas(module):
+    if ambiguous_link():
+        st.page_link("views/explore.py", label="Explore a city")
+        return
     people = module == "People"
     colors = PALETTES[module]
     selection = SELECTION[module]

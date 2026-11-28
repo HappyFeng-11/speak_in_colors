@@ -1,4 +1,14 @@
-# Speak In Colors 1.0.0
+# Speak In Colors release history
+
+## 1.1.1 — Scientific Reliability Update
+
+Public data files retain the original release identifiers. Downloads now check publication hashes, quarantine damaged files and invalidate cached packages after member changes. Case reproduction checks tract membership, excluded counts and reported coverage. Standalone indicator CSVs distinguish the unit of the estimate from the unit of its margin of error. The map permits browser magnification and Atlas captions have improved contrast.
+
+All 416 ACS series were checked against their published universes and units. Each of four same-year cartographic county outlines matched the union of its 242 mapped tracts. These checks establish measurement and cartographic consistency. The choice between resident weighting and tract weighting depends on the research question. Land-only coverage, causal interpretation, physical mobile accessibility and sustained cloud capacity require separate evidence.
+
+[ACS unit checks](docs/audit/followup/units.csv) · [County outlines](docs/audit/followup/county.csv) · [Category totals](docs/audit/followup/partitions.csv). Previous stable version: [v1.1.0](https://github.com/HappyFeng-11/speak_in_colors/releases/tag/v1.1.0).
+
+## 1.0.0
 
 An Open Geospatial Research Initiative by Speak In Colors. Founded and led by Lanjun Feng, project lead and developer.
 

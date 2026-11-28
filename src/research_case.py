@@ -1,7 +1,7 @@
 """Two perspectives on the same verified ACS tract estimates."""
 import io
 import json
-from zipfile import ZIP_DEFLATED, ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from src.analysis import ROOT
 from src.backend import compare_share_methods, metadata, read_table
@@ -70,5 +70,5 @@ def case_package(group, rows, result):
     output = io.BytesIO()
     with ZipFile(output, "w", ZIP_DEFLATED) as archive:
         for filename, data in content.items():
-            archive.writestr(filename, data)
+            archive.writestr(ZipInfo(filename), data, compress_type=ZIP_DEFLATED)
     return output.getvalue()

@@ -1,5 +1,8 @@
 """Cartography and statistical graphics for the People explorer."""
+import re
+
 import folium
+from branca.element import Element
 import pandas as pd
 import plotly.graph_objects as go
 from branca.colormap import LinearColormap
@@ -10,6 +13,17 @@ from src.atlas_theme import SELECTION
 from src.analysis import LAYERS, display
 
 COLORS = ["#eceaf7", "#b7b9e2", "#8085c2", "#60549b", "#382359"]
+
+
+class AtlasMap(folium.Map):
+    def render(self, **kwargs):
+        super().render(**kwargs)
+        # The parent document or Streamlit component already provides a viewport.
+        # Remove Folium's duplicate viewport that prevents browser magnification.
+        header = self.get_root().header
+        name = self.get_name()
+        markup = header._children[name].render()
+        header.add_child(Element(re.sub(r'<meta name="viewport"[^>]*>', "", markup)), name=name)
 
 
 def tract_name(geoid):
@@ -25,7 +39,7 @@ def demographic_map(collection, frame, layer, selected, opacity, *, labels=LAYER
         feature = next(f for f in collection["features"] if f["id"] == selected)
         point = shape(feature["geometry"]).representative_point()
         center = [point.y, point.x]
-    m = folium.Map(location=center, zoom_start=12, tiles=None,
+    m = AtlasMap(location=center, zoom_start=12, tiles=None,
                    control_scale=True, prefer_canvas=False)
     tiles = folium.TileLayer("OpenStreetMap").add_to(m)
     tiles.add_child(folium.map.EventHandler("tileerror", JsCode("""function(event) {

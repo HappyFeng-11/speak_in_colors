@@ -8,6 +8,7 @@ from PIL import Image, ImageDraw
 import streamlit as st
 
 from src.analysis import ROOT, load_data
+from src.backend import available, file_revision
 from src.homepage import THEMES, plane
 
 
@@ -54,7 +55,10 @@ def preview_images(revision):
 
 def library_figure():
     files = ("tracts.geojson", "sf_trees_by_tract.csv", "sf_facilities_by_tract.csv")
-    revision = tuple((ROOT / "data" / f).stat().st_mtime_ns for f in files)
+    if not {"baseline", "trees", "facilities"} <= available().keys() or not all(
+            (ROOT / "data" / name).exists() for name in files):
+        return '<p class="map-note">Map previews unavailable. Browse verified datasets below.</p>'
+    revision = tuple(file_revision(ROOT / "data" / name) for name in files)
     pictures = preview_images(revision)
     names = ["Resident population", "Street tree inventory records", "Municipal facility records"]
     items = []

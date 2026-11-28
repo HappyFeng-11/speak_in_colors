@@ -1,6 +1,7 @@
 """Registry and guarded analysis for the San Francisco research releases."""
 from dataclasses import dataclass
 from functools import lru_cache
+from math import isfinite
 import io
 import json
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
@@ -71,24 +72,59 @@ def _metadata(path, modified):
 
 def metadata(filename):
     path = DATA / filename
-    return _metadata(path, path.stat().st_mtime_ns)
+    return _metadata(path, file_revision(path))
+
+
+@lru_cache(maxsize=64)
+def _file_digest(path, revision):
+    return digest(path)
+
+
+def file_revision(path):
+    stat = path.stat()
+    return stat.st_mtime_ns, stat.st_ctime_ns, stat.st_size
+
+
+def _matches_publication(ds, raw):
+    hashes = raw.get("output_sha256")
+    if isinstance(hashes, str):
+        hashes = {ds.filename: hashes}
+    if not isinstance(hashes, dict):
+        return False
+    for name in (ds.filename, *ds.files):
+        if name == "sf_tracts_2020.geojson":
+            expected = metadata("native_boundary.json")["output_sha256"][name]
+        else:
+            expected = hashes.get(name)
+        path = DATA / name
+        if not expected or _file_digest(path, file_revision(path)) != expected:
+            return False
+    return True
 
 
 def available():
-    return {key: ds for key, ds in DATASETS.items()
-            if not (PUBLIC_RELEASE and key in HELD_DATASETS) and (DATA / ds.filename).is_file() and (DATA / ds.manifest).is_file()
-            and all((DATA / name).is_file() for name in ds.files)}
+    verified = {}
+    for key, ds in DATASETS.items():
+        if PUBLIC_RELEASE and key in HELD_DATASETS:
+            continue
+        try:
+            raw = metadata(ds.manifest)
+            if isinstance(raw, dict) and _matches_publication(ds, raw):
+                verified[key] = ds
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+    return verified
 
 
 def passport(key):
-    ds = available()[key]
+    if PUBLIC_RELEASE and key in HELD_DATASETS:
+        raise KeyError(key)
+    ds = DATASETS[key]
     raw = metadata(ds.manifest)
     descriptor = raw.get("datasets", {}).get(ds.filename, raw)
     sha = raw.get("output_sha256")
     sha = sha.get(ds.filename) if isinstance(sha, dict) else sha
-    checked = bool(sha and digest(DATA / ds.filename) == sha)
-    if isinstance(raw.get("output_sha256"), dict):
-        checked = checked and all(digest(DATA / f) == (metadata("native_boundary.json")["output_sha256"][f] if f == "sf_tracts_2020.geojson" else raw["output_sha256"].get(f)) for f in ds.files)
+    checked = _matches_publication(ds, raw)
     license_info = descriptor.get("license")
     if not license_info and key == "baseline":
         license_info = "U.S. Census Bureau, U.S. government public domain"
@@ -109,7 +145,7 @@ def read_table(key):
     path = DATA / dataset.filename
     if path.suffix != ".csv":
         raise ValueError("Use the original Atlas reader for GeoJSON.")
-    return _csv(path, path.stat().st_mtime_ns).copy()
+    return _csv(path, file_revision(path)).copy()
 
 
 def compatibility(left, right):
@@ -150,7 +186,11 @@ def describe(series, *, additive=False):
 
 def compare_share_methods(numerator, denominator):
     """Compare a resident-weighted share with the mean of tract shares."""
+    if not numerator.index.is_unique or not denominator.index.is_unique:
+        raise ValueError("Each tract must occur once per measure.")
     frame = pd.concat([numerator.rename("n"), denominator.rename("d")], axis=1).dropna()
+    if not all(map(isfinite, frame.n)) or not all(map(isfinite, frame.d)):
+        raise ValueError("Population counts must be finite.")
     if ((frame.n < 0) | (frame.d < 0) | (frame.n > frame.d)).any():
         raise ValueError("Invalid numerator or denominator.")
     valid = frame.loc[frame.d > 0]
@@ -166,6 +206,24 @@ def paired_statistics(frame):
         pairs["left"].nunique() > 1 and pairs["right"].nunique() > 1) else None
     return {"paired_tracts": len(pairs), "excluded_tracts": len(frame) - len(pairs),
             "pearson_r": coefficient}
+
+
+def package_revision(name):
+    """Identify all publication inputs to a prepared session download."""
+    files = set()
+    for key in PACKAGES[name]:
+        ds = DATASETS[key]
+        files.update((ds.filename, ds.manifest, *ds.files))
+    if "sf_tracts_2020.geojson" in files:
+        files.add("native_boundary.json")
+    revision = []
+    for filename in sorted(files):
+        try:
+            stat = (DATA / filename).stat()
+            revision.append((filename, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns))
+        except FileNotFoundError:
+            revision.append((filename, None, None))
+    return name, tuple(revision)
 
 
 def research_package(name):

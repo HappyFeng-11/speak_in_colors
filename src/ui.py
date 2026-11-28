@@ -1,5 +1,7 @@
 import streamlit as st
 
+from src.backend import available, file_revision
+
 from src.analysis import SNAPSHOT, load_data
 
 MODULES = {
@@ -15,10 +17,10 @@ def cached_data(modified):
 
 
 def dataset():
-    if not SNAPSHOT.exists():
+    if "baseline" not in available():
         st.warning("The verified Census snapshot is unavailable. See Open Data for acquisition instructions.")
         st.stop()
-    return cached_data(SNAPSHOT.stat().st_mtime_ns)
+    return cached_data(file_revision(SNAPSHOT))
 
 
 def mast(section, title, description):

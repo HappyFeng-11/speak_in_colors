@@ -116,13 +116,17 @@ def indicator_details(key, layer):
 def extract(city, key, layer, frame, selected=None):
     if layer.dataset in HELD_DATASETS or layer.dataset not in available():
         raise ValueError("Distribution unavailable.")
+    if DATASETS[layer.dataset].city != city:
+        raise ValueError("Dataset unavailable for this city.")
     rows = pd.DataFrame(index=frame.index)
     rows["geographic_name"] = [f"{tract_name(g)} — {CITIES[city].name}" for g in rows.index]
-    rows["value"] = values(key, layer, frame)
+    if layer.dataset not in ("acs", "acs_v1"):
+        rows["value"] = values(key, layer, frame)
     if layer.dataset in ("acs", "acs_v1"):
         records = read_table(layer.dataset)
         var = key.removesuffix(":featured").removesuffix("_pct")
         records = records.loc[records.indicator_id == var].set_index("geoid")
+        rows["value"] = records[layer.field]
         for field in ("estimate", "moe", "estimate_annotation", "denominator"):
             rows[field] = records[field]
     elif layer.dataset == "baseline":
@@ -135,6 +139,9 @@ def extract(city, key, layer, frame, selected=None):
         base = read_table(layer.dataset).set_index("geoid")
         n, d = ("area_m2", "tract_polygon_m2") if layer.field == "polygon_share_pct" else ("total", "population")
         rows["numerator"], rows["denominator"] = base[n], base[d]
+    if "moe" in rows:
+        unit = indicator_details(key, layer)["estimate_unit"]
+        rows = rows.assign(estimate_unit=unit, moe_unit=unit)
     rows = rows.assign(indicator_id=key, period=observation_period(layer),
                        boundary=DATASETS[layer.dataset].geography, unit=layer.unit, release=RELEASE)
     return rows.loc[[selected]] if selected else rows

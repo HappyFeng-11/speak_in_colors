@@ -36,6 +36,7 @@
   --hero-leading: 1.22;
   --prose-leading: 1.6;
 }
+.stApp:has(.atlas-heading) [data-testid="stCaptionContainer"] {color:#585b61;opacity:1}
 .stApp:has(.sic-home) [data-testid="stHeader"] {display:none}
 .stMainBlockContainer:has(.sic-home) {max-width:none;padding:0}
 .sic-home {background:var(--paper);color:var(--ink);font-family:var(--body)}

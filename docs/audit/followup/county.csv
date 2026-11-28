@@ -1,0 +1,5 @@
+year,geoid,tracts,equal,county_m2,county_only_m2,tract_only_m2,url,sha256
+2020,06075,242,True,122462087.00792806,0.0,0.0,https://www2.census.gov/geo/tiger/GENZ2020/kml/cb_2020_us_county_500k.zip,5a7da08e2b9ba1fe5857fcb3d8741eb16baf6e547c8e3f88d948ba84860d2a30
+2022,06075,242,True,122492358.80920567,0.0,0.0,https://www2.census.gov/geo/tiger/GENZ2022/kml/cb_2022_us_county_500k.zip,910f8e68fcb3f39913a38a0d3903c583a7c3060dba6d0138bcd20f09718cc820
+2023,06075,242,True,122480188.35830477,0.0,0.0,https://www2.census.gov/geo/tiger/GENZ2023/kml/cb_2023_us_county_500k.zip,3d6e5c579dd360f9eff27a529e4e6cac797f9a0cf069ec7ee2db620b97f06536
+2024,06075,242,True,122448694.52992795,0.0,0.0,https://www2.census.gov/geo/tiger/GENZ2024/kml/cb_2024_us_county_500k.zip,6b8cb48faba362e629fa179c77a01e3df4472d25730c7275a1cced3f940e6a69

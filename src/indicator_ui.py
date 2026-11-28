@@ -8,6 +8,14 @@ import streamlit as st
 from src.indicator_access import dataset_link, extract, filename, indicator_details
 
 
+def ambiguous_link():
+    fields = ("city", "theme", "dataset", "indicator", "period", "boundary", "release", "geoid", "tract")
+    if any(len(st.query_params.get_all(field)) > 1 for field in fields):
+        st.warning("Repeated map parameters. Open a link with one value per field.")
+        return True
+    return False
+
+
 def share(theme, state):
     path = f"./{theme.lower()}?{urlencode(state)}"
     st.html(f'''<div class="map-share" data-path="{escape(path, quote=True)}">
