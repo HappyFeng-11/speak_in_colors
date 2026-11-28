@@ -45,15 +45,15 @@ LOCAL = {
 }
 
 
-def registry(module):
-    datasets = available()
+def registry(module, city="sf"):
+    datasets = {k: ds for k, ds in available().items() if ds.city == city}
     if module != "People":
         return {key: Layer(label, unit, module, datasets[dataset].title, dataset, field)
                 for dataset, configs in LOCAL[module].items() if dataset in datasets
                 for key, field, label, unit in configs}
     result = {key: Layer(label, "%" if key.endswith("_pct") else "people", "Featured",
                          "U.S. Census Bureau · ACS 2019–2023 · B03003 / B05002", "baseline", key)
-              for key, label in LAYERS.items()}
+              for key, label in LAYERS.items() if "baseline" in datasets}
     for key in ("acs", "acs_v1"):
         if key not in datasets:
             continue

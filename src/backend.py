@@ -24,6 +24,7 @@ class Dataset:
     manifest: str
     geography: str
     files: tuple[str, ...] = ()
+    city: str = "sf"
 
 
 DATASETS = {

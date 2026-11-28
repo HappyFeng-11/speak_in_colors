@@ -7,3 +7,10 @@ An Open Geospatial Research Initiative by Speak In Colors. Founded and led by La
 Explore population, urban environments and resource distributions within San Francisco County through three linked atlases. The public edition includes ACS observations with source definitions, three historical five-year releases, native Census boundaries, tree and park data, facilities, public transport stop records and workplace jobs. Five research packages retain the periods and geographic units of their members. Open Data provides reproducible extracts and provenance. Research compares population-weighted and equal-tract summaries.
 
 CalEnviroScreen files remain available from California OEHHA. Public project downloads exclude their tract values. ACS uncertainty, open-ended estimates, overlapping windows and geographic differences limit comparisons. Berkeley and Oakland are planned. AGPL-3.0-only applies to project code; consult THIRD_PARTY.md for other material. Owner scientific review remains separate from software testing.
+
+## 1.1.0 release candidate — local review, November 28, 2026
+
+- Added shareable, registry-validated Atlas links, explicit boundary and release checks, clipboard fallback and focused Open Data links.
+- Added scoped CSV extracts, linked definitions and source metadata. Preserved the approved public data snapshot.
+- Added Two Ways to Measure a City with exact tract inputs, eligibility, source notes and a standalone reproduction script.
+- Candidate and browser evidence are documented in docs/V1.1_ACCEPTANCE_REPORT.md. Public release date is pending.

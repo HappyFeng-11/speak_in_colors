@@ -7,6 +7,8 @@ import streamlit as st
 import streamlit_folium
 from shapely.geometry import Point, shape
 
+from src.indicator_access import dataset_link, map_state, observation_period, resolve, selection as restore_selection
+from src.indicator_ui import details, share
 from src.atlas_theme import SELECTION
 from src.comparison import county_share
 from src.acs_release import COUNTY
@@ -33,20 +35,12 @@ def controls(frame, options, people):
     if people:
         category_col, layers, tracts, appearance = row.columns([1, 1.4, 1.35, .85])
         categories = list(dict.fromkeys(layer.category for layer in options.values()))
-        category = category_col.selectbox("Category", categories)
+        category = category_col.selectbox("Category", categories, key="atlas_category")
         options = {k: v for k, v in options.items() if v.category == category}
     else:
         layers, tracts, appearance = row.columns([1.5, 1.35, .85])
     labels = {key: desc.label for key, desc in options.items()}
     layer = layers.selectbox("Indicator", list(labels), format_func=labels.get, key="atlas_indicator")
-    incoming = st.query_params.get("tract")
-    if incoming:
-        if incoming in frame.index:
-            st.session_state.map_selection = incoming
-            st.session_state.previous_geography = st.query_params.get("boundary", "")
-        del st.query_params["tract"]
-        if "boundary" in st.query_params:
-            del st.query_params["boundary"]
     if "map_selection" in st.session_state:
         st.session_state.tract = st.session_state.pop("map_selection")
     st.html('<style>[role="option"] {white-space:pre-line} [role="option"] span {white-space:inherit;overflow:visible}</style>')
@@ -87,21 +81,6 @@ def supplemental_profile(geoid, layer, descriptor):
     if pd.notna(tract.moe):
         st.caption(f"Published 90% margin of error for the estimate "
                    f"±{format_value(tract.moe, info['unit'])} ({info['unit']}).")
-
-
-def observation_period(descriptor):
-    ds = DATASETS[descriptor.dataset]
-    raw = metadata(ds.manifest)
-    info = raw.get("datasets", {}).get(ds.filename, raw)
-    if descriptor.dataset == "pollution":
-        return info["indicators"][descriptor.field]["period"]
-    if descriptor.dataset == "exposure":
-        return info["definitions"][descriptor.field][2]
-    dates = sorted(info.get("source_observation_dates", {}))
-    if dates:
-        return f"{dates[0]} to {dates[-1]}"
-    period = info.get("period", info.get("release", "Period unavailable"))
-    return ", ".join(sorted(period)) if isinstance(period, dict) else period
 
 
 def interactive_map(collection, frame, layer, selected, opacity, labels, colors, descriptor, selection):
@@ -185,8 +164,6 @@ def comparison(frame, selected, selection):
 
 def render_atlas(module):
     people = module == "People"
-    layers = registry(module)
-    live = bool(layers)
     colors = PALETTES[module]
     selection = SELECTION[module]
     city_id = st.query_params.get("city", "sf")
@@ -195,6 +172,8 @@ def render_atlas(module):
         st.info("Atlas unavailable for this city.")
         st.page_link("views/explore.py", label="Explore a city")
         return
+    layers = registry(module, city_id)
+    live = bool(layers)
     color = f"var(--{module.lower()})"
     heading = st.empty()
     bar = st.empty()
@@ -202,6 +181,30 @@ def render_atlas(module):
     selected = vintage = None
     if live:
         collection, frame = dataset()
+        incoming = st.query_params.to_dict()
+        marker = (module, tuple(sorted(incoming.items())))
+        if marker != st.session_state.get("atlas_url"):
+            requested = incoming.get("indicator")
+            try:
+                descriptor = resolve(module, incoming) if requested is not None else next(iter(layers.values()))
+            except ValueError as error:
+                st.warning(str(error))
+                st.html(f'<a href="./{module.lower()}?city={city_id}" target="_self">Browse current indicators and periods</a>')
+                return
+            if requested is not None:
+                st.session_state.atlas_indicator = requested
+                if people:
+                    st.session_state.atlas_category = descriptor.category
+            elif any(k in incoming for k in ("period", "release", "geoid")):
+                st.warning("An indicator is required for this map link.")
+                st.html(f'<a href="./{module.lower()}" target="_self">Browse current indicators</a>')
+                return
+            restored, notice = restore_selection(incoming, descriptor, frame.index)
+            st.session_state.map_selection = restored
+            st.session_state.previous_geography = DATASETS[descriptor.dataset].geography
+            if notice:
+                st.info(notice)
+            st.session_state.atlas_url = marker
         layer, selected, opacity, labels = controls(frame, layers, people)
         descriptor = layers[layer]
         vintage = DATASETS[descriptor.dataset].geography
@@ -222,6 +225,10 @@ def render_atlas(module):
             frame = frame.assign(estimate_annotation=series.estimate_annotation, **{layer: series[descriptor.field]})
         elif descriptor.dataset != "baseline":
             frame = frame.assign(**{layer: values(layer, descriptor, frame)})
+        state = map_state(city_id, layer, descriptor, selected)
+        if incoming != state:
+            st.query_params.from_dict(state)
+        st.session_state.atlas_url = (module, tuple(sorted(state.items())))
     else:
         st.caption("Planned · Data selection will open when verified layers are available.")
     query = city_query(city_id, selected, vintage)
@@ -244,8 +251,10 @@ def render_atlas(module):
             if section == "Interactive Map":
                 st.caption("Legend and source · Planned")
         elif section == "Interactive Map":
+            share(module, state)
             interactive_map(collection, frame, layer, selected, opacity, labels, colors, descriptor, selection)
         elif section == "Area Profile":
+            details(module, state, descriptor, frame)
             st.caption(f"{DATASETS[descriptor.dataset].geography} · {observation_period(descriptor)}")
             if people:
                 area_profile(frame, selected)
@@ -258,13 +267,13 @@ def render_atlas(module):
             else:
                 st.info("Select a census tract to see the inventory count.")
         elif section == "Composition" and selected and not people:
-            details = []
+            composition_rows = []
             for key, info in layers.items():
                 if DATASETS[info.dataset].geography == DATASETS[descriptor.dataset].geography:
                     value = values(key, info, frame).at[selected]
-                    details.append({"Indicator": info.label, "Value": format_value(value, info.unit),
+                    composition_rows.append({"Indicator": info.label, "Value": format_value(value, info.unit),
                                     "Unit": info.unit, "Observation period": observation_period(info)})
-            st.dataframe(details, hide_index=True)
+            st.dataframe(composition_rows, hide_index=True)
             st.caption("Only layers on the selected boundary version appear here. Observation periods vary.")
         elif section == "Composition" and selected and people:
             st.markdown("**Population by nativity**")
@@ -315,4 +324,4 @@ def render_atlas(module):
                        "or missing counts are unavailable. The 90% margins of error shown apply to counts.")
             st.caption("A census tract is a statistical subdivision of a county. Its 11-digit GEOID combines state, county and tract codes.")
         elif section == "Download":
-            st.page_link("views/open_data.py", label="Data dictionary and downloads →")
+            st.html(f'<a href="{escape(dataset_link(module, state, descriptor))}" target="_self">Data dictionary and downloads →</a>')

@@ -9,3 +9,7 @@ Open Data builds downloads from data/ and its manifests. Research uses the same 
 The public city route is /city?city=sf. Explore and City Overview use the same keyed City record and cached photograph; CSS selects the card or banner crop. Atlas breadcrumbs link back to that record. The view modules live in views/ because a top-level pages/ directory activates Streamlit's legacy multipage bootstrap on first direct visits.
 
 Final RC: Research draws a shared-axis chart from the existing compare_share_methods result. Open Data uses a single query for source catalog and indicator results, source-file modification times for thumbnail caching, and one prepared ZIP in session state. Changing package discards that selection's prepared payload. src/atlas_theme.py centralizes tract selection fill and outline for maps, legends and charts.
+
+## V1.1 research flows
+
+A changed Atlas URL initializes registered widgets, which then synchronize the URL as the visitor works. src/indicator_access.py resolves scoped layer IDs and prepares extracts. src/indicator_ui.py presents the same definitions and downloads in Atlas and Open Data. Geographic compatibility is checked before restoring selection. src/research_case.py pivots the historical release into the case input table; the chart and downloadable case both use that table.

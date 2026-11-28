@@ -12,3 +12,5 @@
 | 2026-11-27 | Codex | Prepared the scoped AGPL release, disclosure files and public data inventory, and tested an isolated export. | Owner selected AGPL-3.0-only, a free host, the target repository and a final approval gate. | No JOSS submission, publication date or human scientific sign-off is implied. |
 
 Lanjun Feng founded Speak In Colors and leads this initiative as its developer. The attribution and affiliation in CITATION.cff were supplied by Lanjun Feng. Codex updated the release text and ran automated verification.
+
+2026-11-28 · Codex implemented local V1.1 map-state restoration, linked definitions and indicator downloads, and the weighting demonstration using the existing public data snapshot. The owner specified the scope and release boundary. Software tests, browser observations and independent arithmetic are documented in V1.1_ACCEPTANCE_REPORT.md. Human scientific review remains pending.

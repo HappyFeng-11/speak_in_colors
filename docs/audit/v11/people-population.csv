@@ -1,0 +1,2 @@
+geoid,geographic_name,value,estimate,moe,indicator_id,period,boundary,unit,release
+06075010102,Census Tract 101.02 — San Francisco,1795,1795,345,population,2019–2023,GENZ2023 cartographic tract polygons,people,1.0.0

@@ -1,0 +1,2 @@
+geoid,geographic_name,value,estimate,moe,estimate_annotation,denominator,indicator_id,period,boundary,unit,release
+06075010102,Census Tract 101.02 — San Francisco,1.71428571,30.0,49.0,,1750.0,C16001_003E_pct,2019–2023,GENZ2023 cartographic tract polygons,%,1.0.0

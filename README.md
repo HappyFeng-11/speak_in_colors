@@ -45,3 +45,9 @@ The first reconstruction fetches official Census sources. The offline verificati
 See [contributor guidelines](CONTRIBUTING.md) and [citation metadata](CITATION.cff). Version 1.0.0 is an early research website. Copyright © 2026 Lanjun Feng for original code that Lanjun Feng owns and has authority to license. That code is offered under [GNU AGPL v3.0 only](LICENSE). Third-party data, photographs, fonts, software and map services retain their respective terms. No trademark or logo rights are granted under this code license. Retain upstream notices. [Third-party terms](docs/THIRD_PARTY.md).
 
 AI tools assisted with implementation, debugging, documentation and automated verification. Lanjun Feng defined the design, release boundaries and research direction. Scientific interpretation remains subject to independent review. [Contribution record](docs/AI_USAGE.md).
+
+## Research usability preview (local V1.1 candidate)
+
+Copy an Atlas link to reopen its indicator and tract in a separate session. Open **About this indicator** for definitions, the underlying dataset and either tract-specific or countywide tract records. **Two Ways to Measure a City** on Research includes the exact data and standalone calculation behind its chart. The production address above serves the approved public version.
+
+[Map link format](docs/MAP_LINKS.md) · [Indicator definitions and extracts](docs/INDICATOR_LINKING.md) · [Reproduce the research demonstration](docs/RESEARCH_CASE_01.md)

@@ -20,3 +20,7 @@
 - **Standardization.** src/acquire.py assemble and src/spatial_release.py transit/areas match identifiers or geometry. src/acs_release.py acs_value handles Census sentinel values. A blank estimate and zero residents have different meanings.
 - **Editorial views.** src/editorial.py library_figure builds cached publication previews; views/research.py draws the two statistics returned by compare_share_methods. Look up a numerator, denominator and geography before interpreting either value.
 - **Startup and deployment.** app.py registers nine routes via st.navigation. Use WEBSITE_HANDOFF.md to reproduce the local launch, and WEBSITE_DEPLOYMENT.md to plan a controlled target-host test. Exercise: list which files a browser request reads and which upstream inputs belong only to reproduction.
+
+## Reproduce a displayed result
+
+In Research choose Foreign-born share, download the ZIP and open inputs.csv with the geoid column read as text. Run reproduce.py, then find the unmapped rows and the mapped row with zero population. Explain why each was excluded and why a missing polygon alone does not disqualify a populated tract. Compare the two unrounded percentages before rounding the difference. The relevant functions are case_data and case_package in src/research_case.py.

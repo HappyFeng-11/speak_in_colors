@@ -1,9 +1,8 @@
 import streamlit as st
 import plotly.graph_objects as go
 
-from src.backend import compare_share_methods
+from src.research_case import case_data, case_package
 from src.editorial import research_figure
-from src.ui import dataset
 
 st.html('<header class="editor-spread"><div><small>Research / San Francisco</small>'
         '<h1>From data to discovery.</h1><p>One city can look different depending on what you count. '
@@ -17,11 +16,16 @@ steps = [("↓", "Collect", "Trace each release to its source."),
 st.html('<ol class="method-strip">' + "".join(
     f'<li><span aria-hidden="true">{symbol}</span><strong>{name}</strong><p>{detail}</p></li>'
     for symbol, name, detail in steps) + '</ol>')
-st.subheader("How does the county share depend on the weighting?")
-_, frame = dataset()
+st.subheader("Two Ways to Measure a City")
+st.caption("Interactive Research Demonstration · San Francisco County")
+st.write("Population-weighted and tract-weighted perspectives on urban diversity.")
+
 group = st.selectbox("Population measure", ["hispanic", "foreign_born"],
                      format_func={"hispanic": "Hispanic or Latino share", "foreign_born": "Foreign-born share"}.get)
-result = compare_share_methods(frame[group], frame.population)
+rows, result = case_data(group)
+population = "foreign-born" if group == "foreign_born" else "Hispanic or Latino"
+st.write(f"What share of San Francisco residents are estimated to be {population}? "
+         f"What is the average {population} share across its census tracts?")
 left, right = st.columns(2)
 left.metric("Population-weighted share", f"{result['resident_weighted_pct']:.2f}%")
 right.metric("Mean tract share", f"{result['mean_tract_pct']:.2f}%")
@@ -38,6 +42,22 @@ st.write("The first measure divides the combined group count by the combined pop
 st.caption(f"ACS 2019–2023 five-year estimates · {result['valid_tracts']} populated tracts · "
            f"{result['excluded_tracts']} excluded for missing counts or zero population. "
            "These descriptive estimates carry sampling uncertainty.")
+st.metric("Resident-weighted minus tract-weighted", f"{result['difference_pp']:+.2f} pp")
+st.caption(f"{result['source_tracts']} source tracts · {result['mapped_tracts']} mapped · "
+           f"{result['unmatched']} without polygons · {result['zero_denominators']} zero denominators · "
+           f"{result['missing']} missing observations. Geometry is checked separately from statistical eligibility.")
+included = rows.loc[rows.included]
+st.caption(f"Combined counts: {included.numerator.sum():,.0f} of {included.denominator.sum():,.0f} residents. "
+           f"{int((~rows.mapped & rows.denominator.eq(0)).sum())} unmapped and "
+           f"{int((rows.mapped & rows.denominator.eq(0)).sum())} mapped tracts have zero denominators. "
+           "These counts overlap with the geometry totals above.")
+with st.expander("Included and excluded records"):
+    st.dataframe(rows, width="stretch")
+st.write("Each eligible tract contributes in proportion to its population in the first calculation "
+         "and equally in the second. Census boundaries and observation periods affect comparisons. "
+         "The difference is descriptive and does not establish significance or causation.")
+st.download_button("Download case data", case_package(group, rows, result),
+                   f"sf-{group}-2019-2023-case.zip", "application/zip", on_click="ignore")
 st.page_link("views/people.py", label="Explore these populations on the map →")
 
 st.subheader("Research questions under exploration")
